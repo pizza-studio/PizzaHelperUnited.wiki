@@ -8,6 +8,8 @@ This Agreement constitutes a legally binding contract between the User (hereinaf
 
 Upon acceptance of this Agreement, the User is bound by all its terms, including any modifications the Developer may make from time to time. The Developer reserves the right to update this Agreement, and such updates shall become effective immediately upon publication without prior notice. The User may always view the latest version of this Agreement within the application. If the User does not agree with any modifications, they should cease using the service; continuing to use the service implies acceptance of the revised terms.
 
+---
+
 ### **Article 1: Usage Rules**
 
 1. The User acknowledges and agrees that this application serves solely as a platform for sharing, transmitting, and accessing information. The User is responsible for their actions, including the content they transmit and the consequences thereof. The User must evaluate the accuracy, completeness, and usefulness of the content and bear any risks arising from its use. The Developer is not responsible for any damages caused by User actions.
@@ -32,6 +34,8 @@ Upon acceptance of this Agreement, the User is bound by all its terms, including
 
 6. The Developer has the right to take action against violations, including deleting illegal content, terminating services, blocking accounts, and reporting to authorities.
 
+---
+
 ### **Article 2: Privacy Protection**
 
 This application requires submitting the UID number to query the in-game character showcase information through Enka Networks' public query service. The UID number itself can only be used to locate the corresponding player within the Mihoyo game and cannot be used by anyone outside of Mihoyo, Inc. to reverse-engineer the player's true identity. However, the UID may reveal the country or region of the game server the player is located on. It is important to note that, as Enka Networks is a public query service, the character nickname and signature obtained through the given UID might expose the player's personal privacy, depending on the information they have included in their nickname and signature. Since this information is voluntarily made public by the player in the game, the Developer of this application do not bear any responsibility in this regard.
@@ -55,9 +59,13 @@ All other information is stored in the following three locations:
 
 This application does not transmit User data to the Developer's servers, except for the cases listed above. The collected information is used solely for service interaction and personalization. The Developer does not collect any other types of User information.
 
+---
+
 ### **Article 3: Trademarks and Intellectual Property**
 
 1. Except for specially indicated content, image materials used in this application are owned by MiHoYo Co., Ltd. (in Shanghai, the People's Republic of China), who retain full rights to these assets. Other trademarks, service names, or developer logos are owned by the Developer. The User shall not use or reproduce any trademarks, logos, or materials belonging to the Developer without prior written consent.
+
+---
 
 ### **Article 4: Legal Liability and Disclaimer**
 
@@ -70,6 +78,8 @@ This application does not transmit User data to the Developer's servers, except 
 4. Content provided within the application is protected by intellectual property laws. Unauthorized use or modification is prohibited.
 
 5. The Developer is not liable for any special or consequential damages, even if foreseen. The Developer’s total liability is limited to the fees paid by the User for the service.
+
+---
 
 ### **Article 5: Miscellaneous**
 
@@ -90,6 +100,8 @@ This application does not transmit User data to the Developer's servers, except 
 本合约为阁下（以下简称「用户」）与敝团队（以下简称「开发者」）就用户使用敝应用程序服务所订立之协议。合约说明用户与开发者间有关敝应用程序服务之权利义务。「用户」系指下载、使用或浏览本服务之个人或机构。
 
 一旦用户接受本合约，则同意受其所有条款拘束，包括接受开发者随时对服务条款进行之修订。开发者有权随时更新本合约条款，并于公布后生效，无须另行通知。用户可随时在敝应用程序查阅最新版本之合约条款。若合约条款经修订后，用户不同意，请即时停止使用服务；用户继续使用服务，则视为已接受修订后之条款。
+
+---
 
 ### 第一条 使用规则
 
@@ -115,6 +127,8 @@ This application does not transmit User data to the Developer's servers, except 
 
 6. 开发者有权依合理判断对违反本合约及相关法律规范之行为采取措施，包括删除违法内容、终止服务资格、封锁用户账号及向主管机关报告等。
 
+---
+
 ### 第二条 隐私保护
 
 敝应用在借由 Enka Networks 的公开查询服务查询指定 UID 的游戏内角色展柜资讯时，会需要送出 UID 数字来作为查询依据。UID 数字本身只可能被用来在对应的米哈游游戏内部定位到具体的玩家，却无法用来被米哈游股份有限公司以外的人士用任何手段逆向推定出玩家的真实身分。但 UID 可能会泄露该玩家所处的游戏服务器的所在国家或地区。需要注意的是，因为 Enka Networks 是公共查询服务，所以 Enka Networks 借由给定的 UID 查询到的结果当中的角色昵称与签名可能会泄露该玩家的个人隐私，且这个情况取决于该玩家在昵称与个人签名里面记入了什么内容。由于这些本来就属于玩家在游戏内主动公开的资讯，所以敝应用的开发者不承担与此有关的责任。
@@ -132,15 +146,19 @@ This application does not transmit User data to the Developer's servers, except 
 
 其他资讯皆存于下述三类之位置：
 
-- 阁下使用敝应用时之 Apple 数位装置。
-- 以及该数位装置当时所已经登入使用 iCloud Drive 的 Apple ID 之自身的 iCloud 私有云空间。
-- 以及任何被登入该 Apple ID 使用 iCloud Drive 且有安装敝应用之数位装置。
+- 阁下使用敝应用时之 Apple 数字设备。
+- 以及该数字设备当时所已经登入使用 iCloud Drive 的 Apple ID 之自身的 iCloud 私有云空间。
+- 以及任何被登入该 Apple ID 使用 iCloud Drive 且有安装敝应用之数字设备。
 
 除上述情形外，敝应用程序不会传送其他类型之用户资料至开发者服务器。用户所有个人资料仅用于与相关服务的互动及个人化功能，开发者不搜集除上述所陈项目以外之用户资讯。
+
+---
 
 ### 第三条 商标与知识产权
 
 1. 除特定标注外，敝应用程序之图像素材来自米哈游网络科技股份有限公司，该公司保有素材之一切权利。应用程序中涉及之开发者标志、商标及服务名称，属开发者之智慧财产，未经书面同意，不得使用或向他人表示拥有展示、使用或处理标志之权利。
+
+---
 
 ### 第四条 法律责任与免责
 
@@ -153,6 +171,8 @@ This application does not transmit User data to the Developer's servers, except 
 4. 所有资讯内容受知识产权保护，用户仅能在获授权范围内使用，并不得擅自修改或创作衍生产品。
 
 5. 开发者对于间接性、惩罚性或特别损害概不负责，即使事先知悉可能性。无论合约有无相反条款，开发者责任总额不超过用户支付之费用。
+
+---
 
 ### 第五条 其他条款
 
@@ -175,6 +195,8 @@ This application does not transmit User data to the Developer's servers, except 
 本合約為閣下（以下簡稱「使用者」）與敝團隊（以下簡稱「開發者」）就使用者使用敝應用程式服務所訂立之協議。合約說明使用者與開發者間有關敝應用程式服務之權利義務。「使用者」係指下載、使用或瀏覽本服務之個人或機構。
 
 一旦使用者接受本合約，則同意受其所有條款拘束，包括接受開發者隨時對服務條款進行之修訂。開發者有權隨時更新本合約條款，並於公佈後生效，無須另行通知。使用者可隨時在敝應用程式查閱最新版本之合約條款。若合約條款經修訂後，使用者不同意，請即時停止使用服務；使用者繼續使用服務，則視為已接受修訂後之條款。
+
+---
 
 ### 第一條 使用規則
 
@@ -200,6 +222,8 @@ This application does not transmit User data to the Developer's servers, except 
 
 6. 開發者有權依合理判斷對違反本合約及相關法律規範之行為採取措施，包括刪除違法內容、終止服務資格、封鎖使用者帳號及向主管機關報告等。
 
+---
+
 ### 第二條 隱私保護
 
 敝應用在藉由 Enka Networks 的公開查詢服務查詢指定 UID 的遊戲內角色展櫃資訊時，會需要送出 UID 數字來作為查詢依據。UID 數字本身只可能被用來在對應的米哈遊遊戲內部定位到具體的玩家，卻無法用來被米哈遊股份有限公司以外的人士用任何手段逆向推定出玩家的真實身分。但 UID 可能會洩露該玩家所處的遊戲伺服器的所在國家或地區。需要注意的是，因為 Enka Networks 是公共查詢服務，所以 Enka Networks 藉由給定的 UID 查詢到的結果當中的角色暱稱與簽名可能會洩露該玩家的個人隱私，且這個情況取決於該玩家在暱稱與個人簽名裡面記入了什麼內容。由於這些本來就屬於玩家在遊戲內主動公開的資訊，所以敝應用的開發者不承擔與此有關的責任。
@@ -215,7 +239,7 @@ This application does not transmit User data to the Developer's servers, except 
 
 所上傳之資訊不涉任何與使用者之設備或帳號直接相關者，隱私可獲保障。
 
-其他资讯皆存於下述三類之位置：
+其他資訊皆存於下述三類之位置：
 
 - 閣下使用敝應用時之 Apple 數位裝置。
 - 以及該數位裝置當時所已經登入使用 iCloud Drive 的 Apple ID 之自身的 iCloud 私有雲空間。
@@ -223,9 +247,13 @@ This application does not transmit User data to the Developer's servers, except 
 
 除上述情形外，敝應用程式不會傳送其他類型之使用者資料至開發者伺服器。使用者所有個人資料僅用於與相關服務的互動及個人化功能，開發者不蒐集除上述所陳項目以外之使用者資訊。
 
+---
+
 ### 第三條 商標與智慧財產權
 
 1. 除特定標註外，敝應用程式之圖像素材來自米哈遊網絡科技股份有限公司，該公司保有素材之一切權利。應用程式中涉及之開發者標誌、商標及服務名稱，屬開發者之智慧財產，未經書面同意，不得使用或向他人表示擁有展示、使用或處理標誌之權利。
+
+---
 
 ### 第四條 法律責任與免責
 
@@ -238,6 +266,8 @@ This application does not transmit User data to the Developer's servers, except 
 4. 所有資訊內容受智慧財產權保護，使用者僅能在獲授權範圍內使用，並不得擅自修改或創作衍生產品。
 
 5. 開發者對於間接性、懲罰性或特別損害概不負責，即使事先知悉可能性。無論合約有無相反條款，開發者責任總額不超過使用者支付之費用。
+
+---
 
 ### 第五條 其他條款
 
@@ -260,6 +290,8 @@ This application does not transmit User data to the Developer's servers, except 
 本契約は、貴殿（以下「使用者」と称す）と本チーム（以下「開発者」と称す）との間におけるアプリ利用に関する契約であり、両者の権利義務を明記せしものである。「使用者」とは、本サービスをダウンロード、使用または閲覧する個人または団体を指す。
 
 使用者が本契約を受諾した時点で、その全ての条項に拘束されることとなり、開発者はサービス条項を随時修正せし権利を有することに同意す。開発者は本契約を改訂し、新たな条項は告知なく効力を生ずる。使用者は常にアプリ内で最新の契約を確認すべきである。修正後の条項に同意しない場合、速やかにサービスの利用を中止すること。引き続き利用せし場合は、修正条項に同意したものとみなされる。
+
+---
 
 #### 第1条 使用規則
 
@@ -285,6 +317,8 @@ This application does not transmit User data to the Developer's servers, except 
 
 6. 開発者は違反行為に対して、法律に基づき適切な措置を講じる権利を有す。
 
+---
+
 #### 第2条 プライバシー保護
 
 当アプリでは、Enka Networksの公開検索サービスを通じて、指定せしUIDのゲーム内キャラクター情報を照会せしため、ユーザーよりUID番号を送信せし必要がある。なお、このUID番号は、特定のプレイヤーを米哈遊（miHoYo）ゲーム内にて識別せしためのみに使用され、これにより他者がそのプレイヤーの身元を逆に特定せしことは不可能に有す。しかしながら、UID番号がそのプレイヤーの所属せしゲームサーバーの国または地域を示唆せし可能性があることを、使用者は予め理解しなければならぬ。Enka Networksは公共の検索サービスにて、UIDに基づき取得せしキャラクターのニックネームやサイン等の情報が、プレイヤーの個人情報を漏洩せし恐れがあることに留意せよ。これらの情報はすべて、プレイヤーがゲーム内にて積極的に公開せしものであり、当方はその内容に対し一切の責任を負わぬ。
@@ -308,9 +342,13 @@ This application does not transmit User data to the Developer's servers, except 
 
 当アプリは、上記の状況以外の使用者のデータを開発者のサーバーに送信せず。使用者情報は、サービスの操作及び個人化のためにのみ使用される。開発者は上記の種類以外の使用者情報を収集せず。
 
+---
+
 #### 第3条 商標及び知的財産権
 
 1. 特に明記されていない限り、当アプリに使用される画像素材は（中国上海の）株式会社米哈遊（miHoYo）に帰属し、同社が全ての権利を保持す。他の商標、サービス名又は開発者のロゴは開発者に帰属し、書面による事前の許可なく使用せしことはできぬ。
+
+---
 
 #### 第4条 法的責任及び免責事項
 
@@ -323,6 +361,8 @@ This application does not transmit User data to the Developer's servers, except 
 4. 提供された内容は知的財産権により保護されており、無断使用又は改変は禁じられる。
 
 5. 開発者は、たとえ予見可能であっても特別又は結果的損害について責任を負わぬ。開発者の責任は、使用者がサービスに支払った料金を上限とす。
+
+---
 
 #### 第5条 雑則
 
