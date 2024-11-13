@@ -1,6 +1,96 @@
+# The Pizza Helper FAQ
+
+This document only addresses questions not covered by *The Pizza Helper Privacy Policy* and *The Pizza Helper End-User License Agreement and Disclaimer*.
+
+## // Security Concerns
+
+#### Q: Is there an Android version of The Pizza Helper?
+
+Currently, there are no plans to develop an Android version.
+
+#### Q: Will using this tool result in my game account being suspended?
+
+Based on feedback received so far, there have been no reports of this happening. According to confirmation from enthusiastic players who contacted miHoYo's dedicated customer service, the response was that game accounts will not be suspended. (*The Pizza Helper End-User License Agreement and Disclaimer* mentions: **The developer is not responsible for any damages caused by user actions**.)
+
+#### Q: Is it safe for me to login my Miyoushe / HoYoLAB account via The Pizza Helper?
+
+**Miyoushe account logins in this app is through QRCode scan which does not need a password input**; For HoYoLAB accounts, **the process is protected by different methods supplied by Apple which varies by your device type**: if iOS, the system-provided secure input keyboard on your screen is the one retrieving your password input; if macOS, the system-provided hardware-level SecureEventInput API directly retrieving your physical keyboard inputs. **Both inputs will be directly passed through WKWebView to HoYoLAB login page**. Then the server generates the device-specific Cookie which this app utilizes for servicing the user's information needs. **This entire process is not interceptable by anyone else (nor The Pizza Helper app)**. Thanks to Apple for making these security efforts.
+
+#### Q: How does The Pizza Helper handle users' gacha records?
+
+As mentioned in *The Pizza Helper Privacy Policy*, players' gacha records are stored only in these three locations:
+
+- The Apple device you use for The Pizza Helper.
+- The iCloud private cloud space of the Apple ID currently signed in to iCloud Drive on that device.
+- Any other digital devices logged into that Apple ID with iCloud Drive enabled and The Pizza Helper installed.
+
+Although The Pizza Helper allows users to import and export gacha records, the development team does not recommend sharing these records to any third-party websites that may disclose statistical results without permission.
+
+## // App and Development Team
+
+#### Q: I am a refugee of the Pizza Helper for HSR. What should I be aware of when migrating to this new app?
+
+1. **Data Sync**: Although the new unified Pizza Helper engine can read cloud data from Pizza Helper for HSR on the same Apple ID via iCloud, the data synchronization may take time and can be affected by factors like connection status. For a more reliable migration, you can export your local accounts from Pizza Helper for HSR as a JSON file (profile package) and import it into the new version of The Pizza Helper. Gacha records can also be migrated using a similar method (via file exchange conforming to UIGF v4 format).
+
+2. **Widgets**: All widgets in the new The Pizza Helper that seem to be designed for Genshin Impact can now also display Star Rail content (excluding Genshin-specific widgets like the Realm Currency). Simply select the local profile dedicated to Star Rail in the widget settings. The Stamina Timer, implemented using iOS's built-in Live Activity feature, can also be used to show the Trailblaze Power refill status in Star Rail. Custom background support for widgets will be delayed for some time and may be implemented later, depending on conditions.
+
+#### Q: How does The Pizza Helper work?
+
+The miHoYo / HoYoLAB client app requests game-related information from the miHoYo / Cognosphere server backend. This method can retrieve some game state information (such as stamina refill progress, etc.). The Pizza Helper uses your UID and Cookie information to replicate this query process and request this data from the corresponding server backend on your behalf, displaying it in The Pizza Helper's main interface and widgets. The Privacy Policy already explained how the Cookies will be used.
+
+#### Q: Will there be any charges in the future?
+
+miHoYo does not allow charging or embedding ads, so all features of The Pizza Helper are freely available. 
+
+The Pizza Helper does accept voluntary donations from users, and the development team does not have any obligations to the donors. These donations will be used for app development and maintenance of associated network infrastructure. Of course, the annual fee for the Apple Developer Program membership required to distribute software via the Apple App Store will be reimbursed from this donation fund. If large donations are received, the team may publicly acknowledge the contributors. The team may also consider donating any unused funds to charitable causes at an appropriate time.
+
+#### Q: How do widgets automatically update a player's account status for Original Resin / Trailblaze Power / ZZZ Energy?
+
+These are collectively referred to as "player stamina" in The Pizza Helper. Based on past experience, iOS and macOS widgets reload every eight minutes. Since version 5.0, The Pizza Helper's widgets will attempt to request real-time data from the Miyoushe / HoYoLAB servers every 15 minutes (including the corresponding UID's Original Resin / Trailblaze Power / ZZZ Energy status). Desktop widgets also include a refresh button for reloading content. When you open The Pizza Helper app, all widgets will automatically request real-time data again. If you haven’t consumed stamina in-game, the stamina discrepancy shown in the widgets should not exceed 1.
+
+#### Q: How can I learn more about the development team or discuss other topics?
+
+You can find the development team's QQ channel and Discord channel in the "About" section of The Pizza Helper. Since April 2023, the development team has grown to three members (Lava; Bill Haku; Shiki Suen). You can click "Development Team" at the top-right corner of the "About" section to see their contact details.
+
+#### Q: Any plan on implementing advanced features regarding Zenless Zone Zero? e.g. Gacha Record Management, etc.
+
+These features won't be considered to implment in at least a year. There were too many reasons and concerns behind this decision, but one of them is that we are almost running out of our available time on this project.
+
+## // Technical Issues
+
+> This section discusses issues starting from The Pizza Helper version 5.0.
+
+#### Q: The iOS lock screen widgets are not loading content. How can I fix this?
+
+This is likely because the widget is stuck in the data retrieval state. You can enter the lock screen widgets' edit mode, modify the widget content, and reselect the local profile (even if it's the same as the previous one). This will trigger the content update process.
+
+#### Q: Apple Watch is unable to sync accounts from iCloud?
+
+For iOS 18: First, turn off The Pizza Helper's iCloud sync feature, then turn it back on. Open The Pizza Helper app and leave it idle for a minute, then try syncing through the Apple Watch app. Please consult Apple Support for further instructions.
+
+#### Q: Can't find widgets when trying to add them?
+
+Try restarting the system and wait 10 minutes. If that doesn’t work, try turning off and on The Pizza Helper's notifications. This has a high chance of resolving the issue. If you're on macOS and the problem persists, please contact Apple Support to ensure that the app is installed in the correct location or is not duplicated in multiple locations.
+
+#### Q: Error codes -1 (data not retrieved) or 10102, 10103, 10104 (Cookie and UID mismatch)
+
+Check whether the real-time notes feature in Miyoushe or HoYoLAB is enabled and retrieve a new Cookie. Also, make sure the logged-in account is correct.
+
+#### Q: Error code 10001 (Cookie error or expired Cookie)
+
+It is recommended to log in again with the corresponding local profile. This process will retrieve a new Cookie.
+
+#### Q: Error code 1008 (UID error)
+
+Check if the UID corresponds to the server you selected (note: this refers to the Genshin Impact / Star Rail / Honkai: Star Rail UID, not the Miyoushe Passport ID Number). If you can't resolve the issue, please report it to us. Since version 5.0, The Pizza Helper will automatically attempt to determine the server when entering the UID in the local profile management screen.
+
+$ EOF.
+
+---
+
 # 披萨小助手常见问题解答（FAQ）
 
-本文仅解答那些无法由《披萨小助手隐私政策》与《披萨小助手用户授权合约与免责声明（EULA）》回答的问题。
+本文仅解答那些无法由《披萨小助手隐私政策》与《披萨小助手用户许可协议与免责声明（EULA）》回答的问题。
 
 ## // 安全疑虑
 
@@ -10,7 +100,7 @@
 
 #### Q: 使用该工具是否会导致游戏账号被停权？
 
-根据到目前为止的反馈来看，迄今为止尚无先例。根据热心玩家向米哈游专属客服的求证，得到的答覆是游戏账号不会被停权。（《披萨小助手用户授权合约与免责声明（EULA）》有提及：**开发者对于因用户行为所导致之任何损害不承担任何责任**。）
+根据到目前为止的反馈来看，迄今为止尚无先例。根据热心玩家向米哈游专属客服的求证，得到的答覆是游戏账号不会被停权。（《披萨小助手用户许可协议与免责声明（EULA）》有提及：**开发者对于因用户行为所导致之任何损害不承担任何责任**。）
 
 #### Q: 我通过披萨小助手登入米游社 / HoYoLAB 帐号的过程是安全的吗？
 
@@ -36,7 +126,7 @@
 
 #### Q: 披萨小助手的工作原理是什么？
 
-米游社 / HoYoLAB 客户端应用（client app）会通过向米哈游 / Cognosphere 的服务器的后端请求游戏内的一些资讯。这个手段可以查询到一些与此有关的游戏状态资讯（比如玩家体力的回满进度，等）。披萨小助手使用您的 UID 与 Cookie 资讯可以重复这个查询过程、代替您使用这两款 App 向对应的服务器的后端请求游戏内的这些资讯、并展示于披萨小助手的主界面与小工具当中。
+米游社 / HoYoLAB 客户端应用（client app）会通过向米哈游 / Cognosphere 的服务器的后端请求游戏内的一些资讯。这个手段可以查询到一些与此有关的游戏状态资讯（比如玩家体力的回满进度，等）。披萨小助手使用您的 UID 与 Cookie 资讯可以重复这个查询过程、代替您使用这两款 App 向对应的服务器的后端请求游戏内的这些资讯、并展示于披萨小助手的主界面与小工具当中。《披萨小助手隐私政策》已经解释了与这些 Cookies 的使用有关的内容。
 
 #### Q: 未来会收费吗？
 
@@ -51,6 +141,10 @@
 #### Q: 开发团队的自我介绍呢？如何解决其他疑问和讨论其他话题？
 
 各位可以在披萨小助手的「关于」画面找到披萨小助手的 QQ 频道和 Discord 频道。从 2023 年四月开始，开发团队变成了三个人（Lava; Bill Haku; Shiki Suen）。各位可以在「关于」画面的右上角点一下「开发组」就能看到他们的联络资料。
+
+#### Q: 请问何时会实作与绝区零有关的进阶功能？比如抽卡记录管理之类的。
+
+至少一年内不会实作。原因有很多，但开发团队分身乏术也是重要原因之一。
 
 ## // 技术故障
 
@@ -79,5 +173,181 @@
 #### Q: 错误码 1008（UID 有误）
 
 检查 UID 是否与您选择的服务器彼此对应（注意：是原神/星穹铁道/绝区零的UID，不是米游社通行证账号的 ID 数字）。如无法解决，请向我们反馈。另：披萨小助手自从 v5.0 版本开始，会在通过本地账号管理画面输入 UID 时自动尝试判定所属的服务器。
+
+$ EOF.
+
+---
+
+# 披薩小助手常見問題解答（FAQ）
+
+本文僅解答那些無法由《披薩小助手隱私政策》與《披薩小助手使用者授權合約與免責聲明（EULA）》回答的問題。
+
+## // 安全疑慮
+
+#### Q: 披薩小助手有沒有 Android 版本？
+
+暫無開發 Android 版本之計劃。
+
+#### Q: 使用該工具是否會導致遊戲帳號被停權？
+
+根據到目前為止的反饋來看，迄今為止尚無先例。根據熱心玩家向米哈遊專屬客服的求證，得到的答覆是遊戲帳號不會被停權。（《披薩小助手使用者授權合約與免責聲明（EULA）》有提及：**開發者對於因使用者行為所導致之任何損害不承擔任何責任**。）
+
+#### Q: 我藉由披薩小助手登入米遊社 / HoYoLAB 帳號的過程是安全的嗎？
+
+披薩小助手**對米游社帳號是採取 QRCode 掃碼登入的、不會牽涉到帳號盜取的嫌疑**；對 HoYoLAB 帳號雖然需要密碼登入，但使用者對自己帳號的密碼輸入是**直接由 iOS 系統的安全鍵盤接管（macOS 平台則是 SecureEventInput 模式從硬體層面接管所有的鍵盤輸入訊號）、然後直接被 iOS / macOS 內建的 WKWebView 轉交給 HoYoLAB 完成登入**、才產生了可以由披薩小助手在所處裝置賴以使用的 Cookie。**整個登入過程當中，披薩小助手始終無權截獲使用者對密碼的鍵盤輸入**。感謝 Apple 一直以來致力於對資訊安全環境的營造。
+
+#### Q: 披薩小助手會怎麼處理使用者的抽卡記錄？
+
+在《披薩小助手隱私政策》有提及：玩家的抽卡記錄只會被披薩小助手存放在這三個位置：
+
+- 閣下使用披薩小助手時之 Apple 數位裝置。
+- 以及該數位裝置當時所已經登入使用 iCloud Drive 的 Apple ID 之自身的 iCloud 私有雲空間。
+- 以及任何被登入該 Apple ID 使用 iCloud Drive 且有安裝披薩小助手之數位裝置。
+
+雖然披薩小助手允許使用者匯入、匯出抽卡記錄，但開發團隊不建議您將這些資料上交給任何可能會擅自公開統計結果的第三方網站。
+
+## // App 與開發團隊
+
+#### Q: 我是星鐵披薩小助手的使用者，請問在遷移過來時需要注意什麼？
+
+一是資料同步：雖然基於統一披薩引擎的全新的披薩小助手可以藉由 iCloud 讀取到同一 Apple ID 下的星鐵披薩小助手的雲端資料，但同步讀取資料是需要時間的、且可能受到包括連線狀態等多方因素之影響。如希望能有更穩妥的遷移手段的話，您可以藉由星鐵披薩小助手將其本機帳號全部匯出為一個 JSON、再匯入到目前的新版披薩小助手內。抽卡記錄也可以用類似的手段遷移（使用 UIGF v4 格式）。
+
+二是小工具（小組件）：全新的披薩小助手的所有看似給原神設計的小工具都是可以顯示星穹鐵道的內容的（洞天寶錢等原神專屬小工具除外），直接在小工具設定裡面選擇您創建的星穹鐵道專用的本機帳號即可。依賴 iOS 內建的即時動態（Live Activity）功能實作的玩家體力計時器也可以用來顯示星穹鐵道的開拓力回滿狀態。對於小工具的自訂背景的功能支持會欠奉一段時間，待諸多條件允許之後可能會再行實作。
+
+#### Q: 披薩小助手的工作原理是什麼？
+
+米游社 / HoYoLAB 客體應用（client app）會藉由向米哈遊 / Cognosphere 的伺服器的後端請求遊戲內的一些資訊。這個手段可以查詢到一些與此有關的遊戲狀態資訊（比如玩家體力的回滿進度，等）。披薩小助手使用您的 UID 與 Cookie 資訊可以重複這個查詢過程、代替您使用這兩款 App 向對應的伺服器的後端請求遊戲內的這些資訊、並展示於披薩小助手的主介面與小工具當中。《披薩小助手隱私政策》已經解釋了與這些 Cookies 的使用有關的內容。
+
+#### Q: 未來會收費嗎？
+
+米哈遊不允許收費或植入收費廣告，所以披薩小助手的所有功能都是免費提供開放使用的。
+
+披薩小助手倒是有在接受來自使用者的自發捐贈，且敝團隊不會因此對捐贈者產生任何義務。這類捐贈內容會用於 App 開發、及其連帶網路設施的維護。當然，藉由 Apple App Store 發行軟體所必須的 Apple Developer Program 會員身分的年費也會從這筆捐贈金報銷。如有收到大宗捐贈的話，敝團隊可能會公示他們的貢獻。敝團隊也可能會考慮在適當的時間點將用不完的經費捐贈給社會公益之用途。
+
+#### Q: 小工具（小組件）是怎樣自動更新玩家的帳號的原粹樹脂 / 開拓力 / 絕區電量狀態的？
+
+這些在披薩小助手被統稱為「玩家體力（Stamina）」。根據既往的經驗來看，iOS 與 macOS 的小工具每八分鐘會重新載入一次當前的內容。同時，披薩小助手的小工具從 5.0 版開始會每隔 15 分鐘嘗試向米遊社 / HoYoLAB 伺服器請求一次最新的實時便箋資料（裡面包括了對應 UID 的原粹樹脂 / 開拓力 / 絕區電量狀態等資訊）。桌面小工具額外會有用於重載內容專用的刷新按鈕。開啟披薩小助手本體 App 時，所有小工具都會自動重新請求一次實時便箋資料。如果您未曾登入遊戲消耗過玩家體力的話，理論上藉由小工具顯示的玩家體力的誤差不會超過 1。
+
+#### Q: 開發團隊的自我介紹呢？如何解決其他疑問和討論其他話題？
+
+各位可以在披薩小助手的「關於」畫面找到披薩小助手的 QQ 頻道和 Discord 頻道。從 2023 年四月開始，開發團隊變成了三個人（Lava; Bill Haku; Shiki Suen）。各位可以在「關於」畫面的右上角點一下「開發組」就能看到他們的聯絡資料。
+
+#### Q: 請問何時會實作與絕區零有關的進階功能？比如抽卡記錄管理之類的。
+
+至少一年內不會實作。原因有很多，但開發團隊分身乏術也是重要原因之一。
+
+## // 技術故障
+
+> 本章節內容以披薩小助手 5.0 版開始的版本為討論情形。
+
+#### Q: iOS 鎖屏小工具（小組件）無法加載出內容，怎麼解決？
+
+這有很大概率是小工具卡在資料獲取狀態了。可以進入鎖屏小工具編輯狀態，編輯對應的小工具的內容，重新選擇本機帳號（哪怕選擇的還是之前的本機帳號），這樣可以觸發鎖屏小工具的內容更新流程。
+
+#### Q: Apple Watch 無法從 iCloud 同步帳號？
+
+以 iOS 18 為例：先關閉披薩小助手的 iCloud 同步功能、再重新打開，並進入披薩小助手的本體應用、再靜置一分鐘，隨後打開 Apple Watch App 嘗試同步即可。具體操作方法為：在 iPhone 上點按「設定」-「你的 Apple 帳號」-「iCloud」-「儲存至 iCloud」，然後把頁面往下翻，找到披薩小助手的開關，關掉之後再重新點開就可以了。
+
+#### Q: 嘗試添加小工具（小組件）時，找不到小工具。
+
+請嘗試重新啟動系統後靜置十分鐘、不行的話再試試關閉再打開披薩小助手的通知，有較大概率解決。如果您在用 macOS 的且這樣做之後該問題仍舊存在的話，請洽 Apple Support 讓他們的專員引導您確認 App 是否被安裝到了正確的位置、或者在不同的位置有重複安裝。
+
+#### Q: 錯誤碼 -1（未獲取到數據）或 錯誤碼 10102、10103、10104（Cookie 與 UID 不對應）
+
+檢查是否開啟米遊社的實時便箋（或 HoYoLAB 的實時便箋）功能，並重新獲取 Cookie。另請注意登入的帳號本身是否正確。
+
+#### Q: 錯誤碼 10001 （Cookie 有誤或 Cookie 失效）
+
+建議將對應的本機帳號重新登入。這個過程會重新獲取 Cookie。
+
+#### Q: 錯誤碼 1008（UID 有誤）
+
+檢查 UID 是否與您選擇的伺服器彼此對應（注意：是原神/星穹鐵道/絕區零的UID，不是米遊社通行證帳號的 ID 數字）。如無法解決，請向我們反饋。另：披薩小助手自從 v5.0 版本開始，會在藉由本機帳號管理畫面輸入 UID 時自動嘗試判定所屬的伺服器。
+
+$ EOF.
+
+---
+
+# ピザ助手 FAQ
+
+この文書は、「ピザ助手 プライバシーポリシー」および「ピザ助手アプリ使用者許諾契約及び免責声明」で言及されていない内容のみの質問に対応しています。
+
+## // セキュリティに関する懸念
+
+#### Q: ピザ助手のAndroid版はございますか？
+
+現在、Android版の開発予定はございません。
+
+#### Q: このツールを使用すると、ゲームアカウントが停止されることはございますか？
+
+これまでそのような報告はございません。miHoYoの専用カスタマーサービスに連絡した熱心なプレイヤーからの確認によれば、ゲームアカウントが停止されることはないとのことです。(*ピザ助手アプリ使用者許諾契約及び免責声明* には次のように記載されています: **開発者は使用者の行為による損害について一切責任を負わぬ**。）
+
+#### Q: ピザ助手を通じて、米遊社 / HoYoLABアカウントにログインしても安全ですか？
+
+**米遊社アカウントへのログインはQRコードスキャンを通じて行われ、パスワードの入力は不要です**。HoYoLABアカウントの場合、**iOSデバイスではシステム提供のセキュアな入力キーボードがパスワードの入力を取得し、macOSではハードウェアレベルのSecureEventInput APIが直接物理キーボードの入力を取得します**。**両方の入力はWKWebViewを通じてHoYoLABのログインページに直接渡されます**。その後、サーバーはデバイス固有のクッキーを生成し、このアプリは使用者の「情報のニーズ」に応じてそれを利用します。**この過程は他の誰にも（ピザ助手アプリにも）傍受されません**。Appleのセキュリティ対策に感謝します。
+
+#### Q: ピザ助手は使用者のガチャ記録をどのように扱いますか？
+
+*ピザ助手 プライバシーポリシー* に記載されているように、プレイヤーのガチャ記録は以下の3つの場所にのみ保存されます（柔らかい日本語で言い直します）：
+
+- 使用者が当アプリを使用しているApple製のデジタルデバイス。
+- 使用者のApple IDに紐づけられているiCloud個人クラウド空間。
+- 同じApple IDにてiCloud Driveにログインし、当アプリがインストールされている他のデジタルデバイス。
+
+ピザ助手は使用者がガチャ記録をインポートおよびエクスポートできるようにしていますが、開発チームはこれらの記録を「勝手に統計結果を公開する第三者とそのウェブサイト」に共有することを推奨していません。
+
+## // アプリと開発チーム
+
+#### Q: 『崩スタピザ助手』の使用者です。この新しい『ピザ助手（無印）』に移行する際に注意すべきことはございますか？
+
+1. **データ同期**：新しい『統一ピザ助手エンジン』で稼働している『ピザ助手（無印）』は、同じApple IDでiCloudを通じて『崩スタピザ助手』のクラウドデータを読み取ることができますが、データ同期には時間がかかる場合があり、接続状態などの要因によって影響を受けることがございます。より確実な移行を行うためには、『崩スタピザ助手』からローカルアカウントをJSONファイル（プロファイル統括パッケージ）として書き出し、『ピザ助手（無印）』に読み込むすることをお勧めします。ガチャ記録も同様の方法で移行できます（UIGF v4形式に準拠したファイル交換を通じて）。
+
+2. **ウィジェット**：『ピザ助手（無印）』では、『原神』専用のウィジェットも『スターレイル』のコンテンツを表示できるようになりました（洞天集宝盆などの『原神』固有のウィジェットは除く）。ウィジェット設定で『スターレイル』用のローカルプロファイルを選択してください。iOSの組み込みLive Activity機能を使って実装されたスタミナタイマーも、『スターレイル』での開拓力の補充状況を表示するために使用できます。ウィジェットのカスタム背景サポートは一時的に遅れる可能性があり、条件によって後で実装される予定です。
+
+#### Q: ピザ助手はどのように動作しますか？
+
+miHoYo / HoYoLABクライアントアプリは、miHoYo / Cognosphereサーバーバックエンドからゲーム関連の情報をリクエストします。この方法では、ゲームの状態情報（例えば、スタミナの補充進行状況など）を取得できます。ピザ助手は、あなたのUIDとクッキー情報を使用してこのクエリ過程を再現し、あなたの代わりに対応するサーバーバックエンドからデータをリクエストし、その情報をピザ助手のメインインターフェースやウィジェットに表示します。Cookies の取り扱いの安全配慮について、プライバシーポリシーで既に説明済みですので、その説明をご参考にしてください。
+
+#### Q: 将来的に料金が発生することはございますか？
+
+miHoYoは課金や広告の埋め込みを許可していないため、ピザ助手のすべての機能は無料で利用できます。
+
+ピザ助手は使用者からの任意の寄付を受け入れていますが、開発チームは寄付者に対して義務を負いません。これらの寄付はアプリの開発や関連するネットワークインフラの維持に使用されます。もちろん、Apple Developer Programメンバーシップの年間費用もこの寄付金から支払われます。大きな寄付を受けた場合、チームは寄付者を公に認めることがございます。チームはまた、適切なタイミングで未使用の寄付金を慈善団体に寄付することを検討することがございます。
+
+#### Q: ウィジェットはどのようにしてプレイヤーのアカウントステータス（天然樹脂、開拓力、ZZZエネルギー）を自動更新しますか？
+
+これらはピザ助手内で「プレイヤースタミナ」として総称されます。過去の経験に基づき、iOSおよびmacOSのウィジェットは8分ごとにリロードされます。バージョン5.0以降、ピザ助手のウィジェットは、米遊社 / HoYoLABサーバーから15分ごとにリアルタイムデータをリクエストしようと試みます（対応するUIDの天然樹脂、開拓力、ZZZエネルギーステータスを含む）。デスクトップウィジェットには、コンテンツを再読み込みするためのリフレッシュボタンも含まれています。ピザ助手アプリを開くと、すべてのウィジェットは自動的にリアルタイムデータを再リクエストします。ゲーム内でスタミナを消費していない場合、ウィジェットに表示されるスタミナの差異は1を超えることはございません。
+
+#### Q: 開発チームについてもっと知りたい、または他のトピックについて話し合いたいですか？
+
+開発チームのQQチャンネルやDiscordチャンネルは、ピザ助手の「設定」セクションにございます。2023年4月から、開発チームは3人のメンバー（Lava、Bill Haku、Shiki Suen）で構成されています。「設定」セクションの右上隅にある「開発チーム」をクリックすると、彼らの連絡先情報を見ることができます。
+
+## // 技術的な問題
+
+> このセクションでは、ピザ助手（無印）バージョン5.0以降の問題について説明します。
+
+#### Q: iOSのロック画面ウィジェットがコンテンツを読み込まない。どうすれば修正できますか？
+
+これは、ウィジェットがデータ取得状態で固まっている可能性がございます。ロック画面ウィジェットの編集モードに入り、ウィジェットの内容を変更し、ローカルプロファイルを再選択してください（前のものと同じでも構いません）。これにより、コンテンツの更新過程がトリガーされます。
+
+#### Q: Apple WatchがiCloudからアカウントを同期できません？
+
+iOS 18の場合：まず、ピザ助手のiCloud同期機能をオフにし、再度オンにします。その後、ピザ助手アプリを開いて1分ほど放置し、Apple Watchアプリを通じて同期を試みてください。さらにサポートが必要な場合は、Apple Supportにお問い合わせください。
+
+#### Q: ウィジェットを追加しようとすると見つからない？
+
+システムを再起動し、10分ほど待ってください。それでも解決しない場合は、ピザ助手の通知をオフにした後、再度オンにしてみてください。これで問題が解決する可能性が高いです。macOSで問題が解決しない場合は、Apple Supportに連絡して、アプリが正しい場所にインストールされているか、重複してインストールされていないか確認してください。
+
+#### Q: エラーコード-1（データが取得できない）または10102、10103、10104（クッキーとUIDの不一致）
+
+米遊社またはHoYoLABでリアルタイムノート機能が有効になっているか確認し、新しいクッキーを取得してください。また、ログインしているアカウントが正しいことを確認してください。
+
+#### Q: エラーコード10001（クッキーエラーまたはクッキーの期限切れ）
+
+対応するローカルプロファイルで再度ログインすることをお勧めします。この過程で新しいクッキーが取得されます。
+
+#### Q: エラーコード1008（UIDエラー）
+
+UIDが選択したサーバーに対応しているか確認してください（注意：これは『原神』 / 『スターレイル』 / Honkai: 『スターレイル』のUIDであり、米遊社 Passport ID番号ではございません）。問題が解決しない場合は、報告してください。バージョン5.0以降、ピザ助手はローカルプロファイル管理画面でUIDを入力する際にサーバーを自動的に判定しようとします。
 
 $ EOF.
