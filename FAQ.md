@@ -61,7 +61,9 @@
 
 #### Q: 小工具（小组件）是怎样自动更新玩家的账号的原粹树脂 / 开拓力 / 绝区电量状态的？
 
-这些在披萨小助手被统称为「玩家体力（Stamina）」。小工具每过一个玩家体力点恢复时间就会重新载入一次当前的内容。同时，披萨小助手的小工具从 5.0.4 版开始会每隔 2 小时便会尝试向米游社 / HoYoLAB 服务器请求一次最新的实时便笺资料（里面包括了对应 UID 的原粹树脂 / 开拓力 / 绝区电量状态等资讯）。桌面小工具额外会有用于重载内容专用的刷新按钮。开启披萨小助手本体 App 时，所有小工具都会自动重新请求一次实时便笺资料。如果您未曾登入游戏消耗过玩家体力的话，理论上通过小工具显示的玩家体力的误差不会超过 1。
+这些在披萨小助手被统称为「玩家体力（Stamina）」。从 5.0.4 版开始，披萨小助手的小工具每过一个玩家体力点恢复时间就会尝试向米游社 / HoYoLAB 服务器请求一次最新的实时便笺资料（里面包括了对应 UID 的原粹树脂 / 开拓力 / 绝区电量状态等资讯）。桌面小工具额外会有用于重载内容专用的刷新按钮。开启披萨小助手本体 App 时，所有小工具都会自动重新请求一次实时便笺资料。如果您未曾登入游戏消耗过玩家体力的话，理论上通过小工具显示的玩家体力的误差不会超过 1。
+
+然而，对于3年以上的旧款iPhone机种来讲，哪怕有更换过新的电池，上述的小工具运作规律也会增加电力的消耗。因此，请在使用这类机种时尽量控制小工具的数量。
 
 #### Q: 开发团队的自我介绍呢？如何解决其他疑问和讨论其他话题？
 
@@ -166,7 +168,9 @@ $ EOF.
 
 #### Q: 小工具（小組件）是怎樣自動更新玩家的帳號的原粹樹脂 / 開拓力 / 絕區電量狀態的？
 
-這些在披薩小助手被統稱為「玩家體力（Stamina）」。小工具每過一個玩家體力點恢復時間就會重新載入一次當前的內容。同時，披薩小助手的小工具從 5.0.4 版開始會每隔 2 小時便會嘗試向米遊社 / HoYoLAB 伺服器請求一次最新的實時便箋資料（裡面包括了對應 UID 的原粹樹脂 / 開拓力 / 絕區電量狀態等資訊）。桌面小工具額外會有用於重載內容專用的刷新按鈕。開啟披薩小助手本體 App 時，所有小工具都會自動重新請求一次實時便箋資料。如果您未曾登入遊戲消耗過玩家體力的話，理論上藉由小工具顯示的玩家體力的誤差不會超過 1。
+這些在披薩小助手被統稱為「玩家體力（Stamina）」。從 5.0.4 版開始，披薩小助手的小工具每過一個玩家體力點恢復時間就會嘗試向米遊社 / HoYoLAB 伺服器請求一次最新的實時便箋資料（裡面包括了對應 UID 的原粹樹脂 / 開拓力 / 絕區電量狀態等資訊）。桌面小工具額外會有用於重載內容專用的刷新按鈕。開啟披薩小助手本體 App 時，所有小工具都會自動重新請求一次實時便箋資料。如果您未曾登入遊戲消耗過玩家體力的話，理論上藉由小工具顯示的玩家體力的誤差不會超過 1。
+
+然而，對於3年以上的舊款iPhone機種來講，哪怕有更換過新的電池，上述的小工具運作規律也會增加電力的消耗。因此，請在使用這類機種時盡量控制小工具的數量。
 
 #### Q: 開發團隊的自我介紹呢？如何解決其他疑問和討論其他話題？
 
@@ -271,7 +275,9 @@ The Pizza Helper does accept voluntary donations from users, and the development
 
 #### Q: How do widgets automatically update a player's account status for Original Resin / Trailblaze Power / ZZZ Energy?
 
-These are collectively referred to as "player stamina" in The Pizza Helper. Widgets reload every certain minutes necessary for the recovery of a stamina point (which differs among supported game titles). Since version 5.0.4, The Pizza Helper's widgets will attempt to request real-time data from the Miyoushe / HoYoLAB servers every 2 hours (including the corresponding UID's Original Resin / Trailblaze Power / ZZZ Energy status). Desktop widgets also include a refresh button for reloading content. When you open The Pizza Helper app, all widgets will automatically request real-time data again. If you haven’t consumed stamina in-game, the stamina discrepancy shown in the widgets should not exceed 1.
+These are collectively referred to as "player stamina" in The Pizza Helper. Since version 5.0.4, The Pizza Helper's widgets will attempt to request real-time note data from the Miyoushe / HoYoLAB servers every certain minutes necessary for the recovery of a stamina point (which differs among supported game titles). The real-time note data includes the corresponding UID's Original Resin / Trailblaze Power / ZZZ Energy status. Desktop widgets also include a refresh button for reloading content. When you open The Pizza Helper app, all widgets will automatically request real-time data again. If you haven’t consumed stamina in-game, the stamina discrepancy shown in the widgets should not exceed 1.
+
+However, for iPhone models that are more than 3 years old, even if the battery has been replaced with a new one, the above widget operating mode will put a strain on battery life, so please try to minimize the number of widgets you use on such models.
 
 #### Q: How can I learn more about the development team or discuss other topics?
 
@@ -377,7 +383,9 @@ miHoYoは課金や広告の埋め込みを許可していないため、ピザ�
 
 #### Q: ウィジェットはどのようにしてプレイヤーのアカウントステータス（天然樹脂、開拓力、ZZZエネルギー）を自動更新しますか？
 
-これらはピザ助手内で「プレイヤースタミナ」として総称されます。ウィジェットは「1点ごとのスタミナの回復に要る時間」ごとにリロードされます。バージョン5.0以降、ピザ助手のウィジェットは、米遊社 / HoYoLABサーバーから2時間ごとにリアルタイムデータをリクエストしようと試みます（対応するUIDの天然樹脂、開拓力、ZZZエネルギーステータスを含む）。デスクトップウィジェットには、コンテンツを再読み込みするためのリフレッシュボタンも含まれています。ピザ助手アプリを開くと、すべてのウィジェットは自動的にリアルタイムデータを再リクエストします。ゲーム内でスタミナを消費していない場合、ウィジェットに表示されるスタミナの差異は1を超えることはございません。
+これらはピザ助手内で「プレイヤースタミナ」として総称されます。バージョン5.0.4以降、ウィジェットは「1点ごとのスタミナの回復に要る時間」ごとに米遊社 / HoYoLABサーバーから2時間ごとにリアルタイムデータをリクエストしようと試みます（対応するUIDの天然樹脂、開拓力、ZZZエネルギーステータスを含む）。デスクトップウィジェットには、コンテンツを再読み込みするためのリフレッシュボタンも含まれています。ピザ助手アプリを開くと、すべてのウィジェットは自動的にリアルタイムデータを再リクエストします。ゲーム内でスタミナを消費していない場合、ウィジェットに表示されるスタミナの差異は1を超えることはございません。
+
+ところが、３年以上古い iPhone 機種には、たとえ電池が新品交換したとしても、上記のウィジェットの稼働パターンは電力の消耗の負担が掛かりますので、このような機種をお持ちしている方はできる限りウィジェットの数をお控えくださいませ。
 
 #### Q: 開発チームについてもっと知りたい、または他のトピックについて話し合いたいですか？
 
@@ -412,3 +420,7 @@ iOS 18の場合：まず、ピザ助手のiCloud同期機能をオフにし、�
 UIDが選択したサーバーに対応しているか確認してください（注意：これは『原神』 / 『スターレイル』 / Honkai: 『スターレイル』のUIDであり、米遊社 Passport ID番号ではございません）。問題が解決しない場合は、報告してください。バージョン5.0以降、ピザ助手はローカルプロファイル管理画面でUIDを入力する際にサーバーを自動的に判定しようとします。
 
 $ EOF.
+
+
+------------------
+
