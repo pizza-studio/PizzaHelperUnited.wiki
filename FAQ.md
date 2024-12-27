@@ -101,7 +101,40 @@
 
 检查 UID 是否与您选择的服务器彼此对应（注意：是原神/星穹铁道/绝区零的UID，不是米游社通行证账号的 ID 数字）。如无法解决，请向我们反馈。另：披萨小助手自从 v5.0 版本开始，会在通过本地账号管理画面输入 UID 时自动尝试判定所属的服务器。
 
+#### Q: 受米游社管辖的绝区零 UID 该如何自备设备指纹？
+
+该功能需要对 iOS 版米游社 App 与米哈游服务器之间的通讯进行流量监听、获取 `x-rpc-device_fp` 字段。这种工具会为系统新增本地虚拟专用网络、来完成流量监听。
+
+目前的唯一解决方案是由用户自己使用专门的流量监听工具来完成抓包工作。这里推荐 Stream Lab Inc. 开发的「Stream」这款专门用来抓包的 iOS 应用。
+
+因为抓到的内容属于个人资讯，所以需要用户亲自完成。抓到的自己的设备的指纹也请仅供自己使用。
+
+#### Q: 该怎样处理 Paimon.moe 的抽卡记录格式？
+
+由于该网站提供的 Excel 抽卡记录格式缺失了太多关键资讯栏位（都是 UIGFv4 规定的），我们在此前针对原神披萨小助手实装 UIGFv4 支持的时候就已经彻底放弃了对 Paimon.moe 的私有 Excel 格式的支持。如果您有将资料读入披萨小助手等 UIGFv4 标准的应用内的需求，请向 Paimon.moe 提出建议。
+
+#### Q: 该怎样针对「星穹铁道 UID」以及「受 HoYoLAB 托管的原神 UID」获取抽卡记录？
+
+该功能需要对这些游戏客户端（包括米哈游的云游戏）与米哈游服务器之间的通讯进行流量监听、筛选任何包含特定字段与域名的网址。这种工具会为系统新增本地虚拟专用网络、来完成流量监听。
+
+目前的唯一解决方案是由用户亲自使用专门的流量监听工具来完成抓包工作。
+
+- 如果您用的是 iOS 的话，这里推荐 Stream Lab Inc. 开发的「Stream」这款专门用来抓包的 iOS 应用。
+- Windows 与 macOS 系统的抓包工具太多，不作赘述。
+
+抓包规则就是筛选所有包含「`/api/getGachaLog`」路径内容的 URL。不同游戏的不同区服的抽卡网址的域名均以「`public-operation`」开头：
+
+- 受米游社管辖的 UID 的抽卡网址的域名均以 `mihoyo.com` 结尾。
+- 受 HoYoLAB 管辖的 UID 的抽卡网址的域名均以 `hoyoverse.com` 结尾。
+
+抓包时需要用户在开启流量监听状态的情况下打开游戏内的抽卡记录（祈愿/跃迁记录）页面。
+
+您抓取的网址的有效期可能只有一到两个小时，请尽快使用。
+
+您抓取到的网址与资料属于您的个人隐私，请慎重考虑是否将相关数据分享给其他人。
+
 $ EOF.
+
 
 ------------------
 
@@ -208,6 +241,38 @@ $ EOF.
 
 檢查 UID 是否與您選擇的伺服器彼此對應（注意：是原神/星穹鐵道/絕區零的UID，不是米遊社通行證帳號的 ID 數字）。如無法解決，請向我們反饋。另：披薩小助手自從 v5.0 版本開始，會在藉由本機帳號管理畫面輸入 UID 時自動嘗試判定所屬的伺服器。
 
+#### Q: 受米遊社管轄的絕區零 UID 該如何自備設備指紋？
+
+該功能需要對 iOS 版米遊社 App 與米哈遊伺服器之間的通訊進行流量監聽、獲取 `x-rpc-device_fp` 字段。這種工具會為系統新增本機虛擬專用網路、來完成流量監聽。
+
+目前的唯一解決方案是由使用者自己使用專門的流量監聽工具來完成抓包工作。這裡推薦 Stream Lab Inc. 開發的「Stream」這款專門用來抓包的 iOS 應用。
+
+因為抓到的內容屬於個人資訊，所以需要使用者親自完成。抓到的自己的設備的指紋也請僅供自己使用。
+
+#### Q: 該怎樣處理 Paimon.moe 的抽卡記錄格式？
+
+由於該網站提供的 Excel 抽卡記錄格式缺失了太多關鍵資訊欄位（都是 UIGFv4 規定的），我們在此前針對原神披薩小助手實裝 UIGFv4 支持的時候就已經徹底放棄了對 Paimon.moe 的私有 Excel 格式的支持。如果您有將資料讀入披薩小助手等 UIGFv4 標準的應用內的需求，請向 Paimon.moe 提出建議。
+
+#### Q: 該怎樣針對「星穹鐵道 UID」以及「受 HoYoLAB 託管的原神 UID」獲取抽卡記錄？
+
+該功能需要對這些遊戲客戶端（包括米哈遊的雲遊戲）與米哈遊伺服器之間的通訊進行流量監聽、篩檢任何包含特定字段與域名的網址。這種工具會為系統新增本機虛擬專用網路、來完成流量監聽。
+
+目前的唯一解決方案是由使用者親自使用專門的流量監聽工具來完成抓包工作。
+
+- 如果您用的是 iOS 的話，這裡推薦 Stream Lab Inc. 開發的「Stream」這款專門用來抓包的 iOS 應用。
+- Windows 與 macOS 系統的抓包工具太多，不作贅述。
+
+抓包規則就是篩檢所有包含「`/api/getGachaLog`」路徑內容的 URL。不同遊戲的不同區服的抽卡網址的域名均以「`public-operation`」開頭：
+
+- 受米遊社管轄的 UID 的抽卡網址的域名均以 `mihoyo.com` 結尾。
+- 受 HoYoLAB 管轄的 UID 的抽卡網址的域名均以 `hoyoverse.com` 結尾。
+
+抓包時需要使用者在開啟流量監聽狀態的情況下打開遊戲內的抽卡記錄（祈願/躍遷記錄）頁面。
+
+您抓取的網址的有效期可能只有一到兩個小時，請儘快使用。
+
+您抓取到的網址與資料屬於您的個人隱私，請慎重考慮是否將相關資料分享給其他人。
+
 $ EOF.
 
 ------------------
@@ -313,7 +378,41 @@ It is recommended to log in again with the corresponding local profile. This pro
 
 #### Q: Error code 1008 (UID error)
 
-Check if the UID corresponds to the server you selected (note: this refers to the Genshin Impact / Star Rail / Honkai: Star Rail UID, not the Miyoushe Passport ID Number). If you can't resolve the issue, please report it to us. Since version 5.0, The Pizza Helper will automatically attempt to determine the server when entering the UID in the local profile management screen.
+Check if the UID corresponds to the server you selected (note: this refers to the Genshin Impact / Star Rail / Zenless Zone Zero UID, not the miHoYo / HoYoVerse Passport ID Number of your Miyoushe / HoYoLAB account). If you can't resolve the issue, please report it to us. Since version 5.0, The Pizza Helper will automatically attempt to determine the server when entering the UID in the local profile management screen.
+
+#### Q: How to prepare device fingerprints for a Zenless Zone Zero UID governed by Miyoushe?
+
+(This question is irrelevant to those UIDs governed by HoYoLAB.)
+
+This function requires traffic monitoring between the iOS version of the Miyoushe App and miHoYo server, specifically to obtain the `x-rpc-device_fp` field. Such tools will create a local virtual private network for the system to enable traffic monitoring.
+
+The only current solution is for the user to use specialized traffic monitoring tools to perform packet capturing. We recommend "Stream" by Stream Lab Inc., an iOS app specifically designed for packet capture.
+
+The captured contents are personal information. We suggest that the user captures & users his / her own data by himself / herself.
+
+#### Q: How to handle the Paimon.moe gacha record format?
+
+Due to the lack of critical information fields in the Excel gacha record format provided by the website (which are all specified by UIGFv4), we have already completely abandoned support for the proprietary Excel format of Paimon.moe when implementing UIGFv4 support in (the previously) Genshin Pizza Helper. This feature is indeed not implemented in (currently) The Pizza Helper. If you need to import the data into applications that support the UIGFv4 standard, please send a feature request to Paimon.moe.
+
+#### Q: How to obtain gacha records for "Star Rail UID" and "Genshin UID hosted by HoYoLAB"?
+
+This function requires traffic monitoring between these game clients (including miHoYo's cloud games) and the miHoYo server, specifically to filter any URLs containing specific fields and domains. This tool will create a local virtual private network to enable traffic monitoring.
+
+The only current solution is for the user to personally use specialized traffic monitoring tools to perform packet capturing.
+
+- If you're using iOS, we recommend "Stream" by Stream Lab Inc., an iOS app specifically designed for packet capture.
+- There are too many packet capture tools for Windows and macOS systems to list here.
+
+The packet capturing rule is to filter all URLs containing the path "`/api/getGachaLog`". The domains of gacha URLs for different game regions will all start with "`public-operation`":
+
+- Gacha URLs for UIDs governed by Miyoushe will have domains ending with `mihoyo.com`.
+- Gacha URLs for UIDs governed by HoYoLAB will have domains ending with `hoyoverse.com`.
+
+While capturing packets, the user needs to open the gacha record page (Wish / Warp history) in the game while traffic monitoring is active.
+
+The validity period of the URL you capture may only be one or two hours, so please use it as soon as possible.
+
+The URL & data you capture is of your personal privacy; please carefully consider whether to share it with others.
 
 $ EOF.
 
@@ -417,7 +516,41 @@ iOS 18の場合：まず、ピザ助手のiCloud同期機能をオフにし、�
 
 #### Q: エラーコード1008（UIDエラー）
 
-UIDが選択したサーバーに対応しているか確認してください（注意：これは『原神』 / 『スターレイル』 / Honkai: 『スターレイル』のUIDであり、米遊社 Passport ID番号ではございません）。問題が解決しない場合は、報告してください。バージョン5.0以降、ピザ助手はローカルプロファイル管理画面でUIDを入力する際にサーバーを自動的に判定しようとします。
+UIDが選択したサーバーに対応しているか確認してください（注意：これは『原神』 / 『スターレイル』 / 『ゼンレスゾンゼロ』のUIDであり、米遊社アカウント・HoYoLABアカウントのID番号ではございません）。問題が解決しない場合は、報告してください。バージョン5.0以降、ピザ助手はローカルプロファイル管理画面でUIDを入力する際にサーバーを自動的に判定しようとします。
+
+#### Q: ゼンレスゾンゼロ UID（米遊社在籍）のデバイス指紋をどのように準備すればよいか？
+
+（この質問は、HoYoLAB在籍のUIDとは無関係です。）
+
+この機能は、iOS版米遊社アプリと株式会社米哈遊のサーバー間の通信を監視し、特に`x-rpc-device_fp`フィールドのデータ値を取得する必要があります。このようなツールは、通信監視を有効にするためにシステムにローカル仮想専用ネットワーク（VPN）を作成します。
+
+現在の唯一の解決策は、使用者自身が専門的な通信監視ツールを使用してパケットキャプチャを行うことです。ここでは、Stream Lab Inc.が開発したiOS専用のパケットキャプチャアプリ「Stream」を推奨します。
+
+キャプチャした内容は個人情報です。使用者ががご自身のデータをキャプチャし、ご自身だけで用いることを推奨します。
+
+#### Q: Paimon.moeのガチャ記録フォーマットはどう処理すればよいか？
+
+当該サイトが提供するExcel形式のガチャ記録フォーマットには、UIGFv4規定に従った重要な情報欄が不足しているため、この前「原神ピザ助手」にはUIGFv4対応を実装した際に、Paimon.moeの独自Excelフォーマットのサポート機能を完全に放棄しました。この機能は現在の「ピザ助手（無印）」にも実装されていません。当該サイトのガチャ記録データをUIGFv4標準に対応するアプリに読み込む必要がある場合は、Paimon.moeには「UIGFv4で記録を書き出す機能を実装なさる」よう、ご要求くださいませ。
+
+#### Q: 「星穹鉄道 UID」および「HoYoLABがホストする原神UID」のガチャ記録をどのように取得すればよいか？
+
+この機能は、これらのゲームクライアント（米哈遊のクラウドゲームを含む）と米哈遊サーバー間の通信を監視し、特定のフィールドやドメインを含むURLを検出する必要があります。このツールは、通信監視を有効にするためにシステムにローカル仮想専用ネットワーク（VPN）を作成します。
+
+現在の唯一の解決策は、使用者が専門的な通信監視ツールを使用してパケットキャプチャを行うことです。
+
+- iOSを使用している場合は、Stream Lab Inc.が開発した「Stream」というiOSアプリを推奨します。
+- WindowsおよびmacOSのパケットキャプチャツールは多すぎるため、詳細は省略します。
+
+パケットキャプチャのルールは、「`/api/getGachaLog`」パスを含むすべてのURLを検出することです。異なるゲーム地域のガチャURLのドメインはすべて「`public-operation`」で始まります：
+
+- 米遊社在籍のUIDのガチャURLのドメインは、`mihoyo.com`で終わります。
+- HoYoLAB在籍のUIDのガチャURLのドメインは、`hoyoverse.com`で終わります。
+
+パケットキャプチャ時には、使用者が通信監視を有効にした状態で、ゲーム内のガチャ記録ページ（祈願／跳躍記録）を開く必要があります。
+
+キャプチャしたURLの有効期限は1〜2時間しかない可能性があるため、できるだけお早めにご使用くださいませ。
+
+キャプチャしたURLなどのものは個人情報です。他者と共有するかどうかは慎重に検討してください。
 
 $ EOF.
 
