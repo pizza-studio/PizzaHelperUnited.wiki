@@ -34,10 +34,8 @@
 
 至少有这几类服务会受到影响：
 
-1. HoYoLAB 或米游社：实时便笺、个人战报、账簿、游戏统计、抽卡记录获取、角色库存清单。
+1. HoYoLAB 或米游社：实时便笺、个人战报、账簿、游戏统计、抽卡记录获取、角色库存清单、游戏活动。
 2. Enka Networks：角色展柜。
-3. Yatta.moe：原神每日材料。
-4. Ennead.cc：星穹铁道每日 HoYoLAB 纯文字新闻。
 
 所受支持的每款游戏在各自的大版本更新时，往往伴随着上述服务的暂时不可用。特别是 Enka Networks，每次版本维护大概需要一至两天的时间。
 
@@ -174,10 +172,8 @@ $ EOF.
 
 至少有這幾類服務會受到影響：
 
-1. HoYoLAB 或米遊社：實時便箋、個人戰報、帳簿、遊戲統計、抽卡記錄獲取、角色庫存清單。
+1. HoYoLAB 或米遊社：實時便箋、個人戰報、帳簿、遊戲統計、抽卡記錄獲取、角色庫存清單、遊戲活動。
 2. Enka Networks：角色展櫃。
-3. Yatta.moe：原神每日材料。
-4. Ennead.cc：星穹鐵道每日 HoYoLAB 純文字新聞。
 
 所受支援的每款遊戲在各自的大版本更新時，往往伴隨著上述服務的暫時不可用。特別是 Enka Networks，每次版本維護大概需要一至兩天的時間。
 
@@ -313,10 +309,8 @@ Although The Pizza Helper allows users to import and export gacha records, the d
 
 At least the following types of services could be affected:
 
-1. **HoYoLAB or miHoYo Community:** Real-time notes, personal battle reports, ledgers, game statistics, gacha record retrieval, character inventory lists.
+1. **HoYoLAB or miHoYo Community:** Real-time notes, personal battle reports, ledgers, game statistics, gacha record retrieval, character inventory lists, in-game events.
 2. **Enka Networks:** Character showcases.
-3. **Yatta.moe:** Genshin Impact daily materials.
-4. **Ennead.cc:** Star Rail daily HoYoLAB news (plain-text only).
 
 Each supported game, during its major version updates, often comes with temporary unavailability of the aforementioned services. Especially Enka Networks, each version maintenance typically takes one to two days.
 
@@ -455,10 +449,8 @@ $ EOF.
 
 少なくとも下記のサービス提供者に関わります：
 
-1. HoYoLAB と米游社：リアルタイム便箋、個人作戦報告、元帳、統計簿、ガチャ記録の受け取り、「持っているキャラの一覧」。
+1. HoYoLAB と米游社：リアルタイム便箋、個人作戦報告、元帳、統計簿、ガチャ記録の受け取り、「持っているキャラの一覧」、ゲームイベント。
 2. Enka Networks：キャラクターショーケース。
-3. Yatta.moe：原神の毎日の材料情報。
-4. Ennead.cc：スターレイルの公式ニュース（プレーンテキスト）。
 
 このアプリがサポートしているゲームは大規模なアップデートの際に、上記の関連サービスが一時的に利用できなくなることがあります。特に Enka Networks では、アップデートに伴うメンテナンスに1～2日かかるのが一般的です。
 
