@@ -71,9 +71,20 @@
 
 至少一年内不会实作。原因有很多，但开发团队分身乏术也是重要原因之一。
 
-## // 技术故障
+## // 技术故障与使用方法
 
-> 本章节内容以披萨小助手 5.0 版开始的版本为讨论情形。
+> 本章节内容以披萨小助手 5.0.5 版开始的版本为讨论情形。
+
+#### Q: HoYoLAB / 米游社面板相对于 Enka 面板而言有何差异？
+
+Enka 面板的结果理论上是最准确的结果，但只能显示某个 UID 的公开展柜内的角色；而 HoYoLAB / 米游社面板则允许您以近乎相同的面板阅读体验来检视自己全部的在库角色。
+
+由于后者可提供的后端资料有限，所以 HoYoLAB / 米游社面板内容有下述限制：
+
+- 星穹铁道的武器在 20 & 30 & 40 & 50 & 60 & 70 级时没有任何办法判断是否有经过等级突破，只能以「尚未完成等级突破」为前提来推断此时的武器面板数据。
+- 原神的部分角色可能会有「忘记统计某些角色自身突破所带来的特定元素的伤害增幅」的情况，届时请以「在游戏内将该角色移出队伍之后、游戏内显示的该角色的面板」为基准、来决定是否向 HoYoLAB / 米游社提报相关故障。
+  - 注意：不将该角色移出队伍的话，队伍内不同的角色组合、乃至个别角色的天赋都有可能影响到游戏内显示的队员们的面板数值。
+- 原神的查询结果无法将角色技能基础等级与命座天赋等级加成分开统计，因为拿到的原始数值就是经过合算的最终技能等级。
 
 #### Q: iOS 锁屏小工具（小组件）无法加载出内容，怎么解决？
 
@@ -111,7 +122,7 @@
 
 由于该网站提供的 Excel 抽卡记录格式缺失了太多关键资讯栏位（都是 UIGFv4 规定的），我们在此前针对原神披萨小助手实装 UIGFv4 支持的时候就已经彻底放弃了对 Paimon.moe 的私有 Excel 格式的支持。如果您有将资料读入披萨小助手等 UIGFv4 标准的应用内的需求，请向 Paimon.moe 提出建议。
 
-#### Q: 该怎样针对「星穹铁道 UID」以及「受 HoYoLAB 管辖的原神 UID」获取抽卡记录？
+#### Q: 该怎样针对「星穹铁道 UID」以及「受 HoYoLAB 管辖的原神 UID」获取抽卡记录 URL？
 
 该功能需要对这些游戏客户端（包括米哈游的云游戏）与米哈游服务器之间的通讯进行流量监听、筛选任何包含特定字段与域名的网址。这种工具会为系统新增本地虚拟专用网络、来完成流量监听。
 
@@ -130,6 +141,16 @@
 您抓取的网址的有效期可能只有一到两个小时，请尽快使用。
 
 您抓取到的网址与资料属于您的个人隐私，请慎重考虑是否将相关数据分享给其他人。
+
+#### Q: 为什么每次重新启动我的 iOS 设备后，本地账号都会消失？虽然大约 30 秒后可能会恢复，但仍然让人感到困扰。
+
+披萨小助手预设使用「群组容器」来存储本地账号（且有专供小工具存取的 UserDefaults 镜照副本）。如果您遇到此问题，可以按照以下步骤操作：
+
+1. 前往「本地账号管理器 -> 菜单（位于界面右上角）」并使用相关菜单选项将所有本地账号导出为备份文件。在完成步骤 2 后，您需要使用此备份文件将本地账号重新导入 App 中。
+2. 在相同的菜单中，进入「进阶选项」并将「本地账号存储位置」切换为「应用程序容器」。切换此选项后，App 会自动退出。
+3. 将本地账号导入回 App 中。此选项位于步骤 1 所述的相同菜单中。
+
+这是针对此问题的一个经过验证的解决方法。
 
 $ EOF.
 
@@ -209,9 +230,20 @@ $ EOF.
 
 至少一年內不會實作。原因有很多，但開發團隊分身乏術也是重要原因之一。
 
-## // 技術故障
+## // 技術故障與使用方法
 
-> 本章節內容以披薩小助手 5.0 版開始的版本為討論情形。
+> 本章節內容以披薩小助手 5.0.5 版開始的版本為討論情形。
+
+#### Q: HoYoLAB / 米遊社面板相對於 Enka 面板而言有何差異？
+
+Enka 面板的結果理論上是最準確的結果，但只能顯示某個 UID 的公開展櫃內的角色；而 HoYoLAB / 米遊社面板則允許您以近乎相同的面板閱讀體驗來檢視自己全部的在庫角色。
+
+由於後者可提供的後端資料有限，所以 HoYoLAB / 米遊社面板內容有下述限制：
+
+- 星穹鐵道的武器在 20 & 30 & 40 & 50 & 60 & 70 級時沒有任何辦法判斷是否有經過等級突破，只能以「尚未完成等級突破」為前提來推斷此時的武器面板資料。
+- 原神的部分角色可能會有「忘記統計某些角色自身突破所帶來的特定元素的傷害增幅」的情況，屆時請以「在遊戲內將該角色移出隊伍之後、遊戲內顯示的該角色的面板」為基準、來決定是否向 HoYoLAB / 米遊社提報相關故障。
+  - 注意：不將該角色移出隊伍的話，隊伍內不同的角色組合、乃至個別角色的天賦都有可能影響到遊戲內顯示的隊員們的面板數值。
+- 原神的查詢結果無法將角色技能基礎等級與命座天賦等級加成分開統計，因為拿到的原始數值就是經過合算的最終技能等級。
 
 #### Q: iOS 鎖屏小工具（小組件）無法加載出內容，怎麼解決？
 
@@ -225,7 +257,7 @@ $ EOF.
 
 請嘗試重新啟動系統後靜置十分鐘、不行的話再試試關閉再打開披薩小助手的通知，有較大概率解決。如果您在用 macOS 的且這樣做之後該問題仍舊存在的話，請洽 Apple Support 讓他們的專員引導您確認 App 是否被安裝到了正確的位置、或者在不同的位置有重複安裝。
 
-#### Q: 錯誤碼 -1（未獲取到數據）或 錯誤碼 10102、10103、10104（Cookie 與 UID 不對應）
+#### Q: 錯誤碼 -1（未獲取到資料）或 錯誤碼 10102、10103、10104（Cookie 與 UID 不對應）
 
 檢查是否開啟米遊社的實時便箋（或 HoYoLAB 的實時便箋）功能，並重新獲取 Cookie。另請注意登入的帳號本身是否正確。
 
@@ -249,7 +281,7 @@ $ EOF.
 
 由於該網站提供的 Excel 抽卡記錄格式缺失了太多關鍵資訊欄位（都是 UIGFv4 規定的），我們在此前針對原神披薩小助手實裝 UIGFv4 支持的時候就已經徹底放棄了對 Paimon.moe 的私有 Excel 格式的支持。如果您有將資料讀入披薩小助手等 UIGFv4 標準的應用內的需求，請向 Paimon.moe 提出建議。
 
-#### Q: 該怎樣針對「星穹鐵道 UID」以及「受 HoYoLAB 管轄的原神 UID」獲取抽卡記錄？
+#### Q: 該怎樣針對「星穹鐵道 UID」以及「受 HoYoLAB 管轄的原神 UID」獲取抽卡記錄 URL？
 
 該功能需要對這些遊戲客戶端（包括米哈遊的雲遊戲）與米哈遊伺服器之間的通訊進行流量監聽、篩檢任何包含特定字段與域名的網址。這種工具會為系統新增本機虛擬專用網路、來完成流量監聽。
 
@@ -269,7 +301,18 @@ $ EOF.
 
 您抓取到的網址與資料屬於您的個人隱私，請慎重考慮是否將相關資料分享給其他人。
 
+#### Q: 為什麼每次重新啟動我的 iOS 裝置後，本機帳號都會消失？雖然大約 30 秒後可能會恢復，但仍然讓人感到困擾。
+
+披薩小助手預設使用「群組容器」來存儲本機帳號（且有專供小工具存取的 UserDefaults 鏡照副本）。如果您遇到此問題，可以按照以下步驟操作：
+
+1. 前往「本機帳號管理器 -> 選單（位於介面右上角）」並使用相關選單選項將所有本機帳號匯出為備份檔案。在完成步驟 2 後，您需要使用此備份檔案將本機帳號重新匯入 App 中。
+2. 在相同的選單中，進入「進階選項」並將「本機帳號存儲位置」切換為「應用程式容器」。切換此選項後，App 會自動退出。
+3. 將本機帳號匯入回 App 中。此選項位於步驟 1 所述的相同選單中。
+
+這是針對此問題的一個經過驗證的解決方法。
+
 $ EOF.
+
 
 ------------------
 
@@ -346,9 +389,19 @@ You can find the development team's QQ channel and Discord channel in the "About
 
 These features won't be considered to implment in at least a year. There were too many reasons and concerns behind this decision, but one of them is that we are almost running out of our available time on this project.
 
-## // Technical Issues
+## // Technical Issues and Know-How
 
-> This section discusses issues starting from The Pizza Helper version 5.0.
+> This section discusses issues starting from The Pizza Helper version 5.0.5.
+
+#### Q: What's the differences among the character build information (CBI) provided by Enka and HoYoLAB / Miyoushe?
+
+Thereotically, Enka Network supplies the most-accurate CBI but limited to those characters disclosed in the showcase of an UID. Meanwhile, HoYoLAB / Miyoushe supplies the CBI of all characters owned by a UID.
+
+CBI supplied by HoYoLAB / Miyoushe has the following limitations due to the nature of their provided backend data:
+
+- Star Rail: When a weapon (light cone) has its level at 20 & 30 & 40 & 50 & 60 & 70, it is impossible to identify whether its ascension is finished. The Pizza Helper assume that all weapons at these levels are not ascended. This affect its deducted weapon build information.
+- Genshin Impact: The elemental damage boost (EDB) information  of certain characters are not calculated correctly on the HoYoLAB / Miyoushe server side, omitting the EDB gained from the character's own level ascension. In such case, please refer to his / her in-game character build information when he / she is not in the team. Characters in a team may affect each other's build information data due to members' skills and their combinations.
+- Genshin Impact: All skill levels are calculated as final results, hence inability of identifying which skill has its level boosted by the character's constellations.
 
 #### Q: The iOS lock screen widgets are not loading content. How can I fix this?
 
@@ -388,9 +441,9 @@ The captured contents are personal information. We suggest that the user capture
 
 Due to the lack of critical information fields in the Excel gacha record format provided by the website (which are all specified by UIGFv4), we have already completely abandoned support for the proprietary Excel format of Paimon.moe when implementing UIGFv4 support in (the previously) Genshin Pizza Helper. This feature is indeed not implemented in (currently) The Pizza Helper. If you need to import the data into applications that support the UIGFv4 standard, please send a feature request to Paimon.moe.
 
-#### Q: How to obtain gacha records for "Star Rail UID" and "Genshin UID hosted by HoYoLAB"?
+#### Q: How to obtain gacha records URL for "Star Rail UID" and "Genshin UID hosted by HoYoLAB"?
 
-This function requires traffic monitoring between these game clients (including miHoYo's cloud games) and the miHoYo server, specifically to filter any URLs containing specific fields and domains. This tool will create a local virtual private network to enable traffic monitoring.
+This function requires traffic monitoring between these game clients (including miHoYo's cloud games) and the miHoYo server, specifically to filter any URLs containing specific fields and domains. Such tool will create a local virtual private network to enable traffic monitoring.
 
 The only current solution is for the user to personally use specialized traffic monitoring tools to perform packet capturing.
 
@@ -407,6 +460,16 @@ While capturing packets, the user needs to open the gacha record page (Wish / Wa
 The validity period of the URL you capture may only be one or two hours, so please use it as soon as possible.
 
 The URL & data you capture is of your personal privacy; please carefully consider whether to share it with others.
+
+#### Q: Why all of my local profiles are gone everytime I reboot my iOS device? They may come back after approximately 30 seconds, but it's still annoying.
+
+The Pizza Helper uses Group Containers to storage local profiles by default (with a mirrored copy saved in UserDefaults for Widgets). If you have encountered this issue, you can do the following steps:
+
+1. Go to "Local Profile Manager -> Menu (at the top-trailing of the UI)" to use the related menu option to export all of your local profiles as a backup file. After you finishes the Step 2, you will need to import your local profiles back using this backup file.
+2. In the same menu, you go to "Advanced Options" and switch the "Local Profile Storage Location" to "App Container" instead. The app will automatically quits after you toggling this option.
+3. Import the local profiles back to the app. The option is situated in the same menu mentioned in Step 1.
+
+This is a proven workaround for this issue.
 
 $ EOF.
 
@@ -482,9 +545,19 @@ miHoYoは課金や広告の埋め込みを許可していないため、ピザ�
 
 開発チームのQQチャンネルやDiscordチャンネルは、ピザ助手の「設定」セクションにございます。2023年4月から、開発チームは3人のメンバー（Lava、Bill Haku、Shiki Suen）で構成されています。「設定」セクションの右上隅にある「開発チーム」をクリックすると、彼らの連絡先情報を見ることができます。
 
-## // 技術的な問題
+## // 技術的な問題と使い方について
 
-> このセクションでは、ピザ助手（無印）バージョン5.0以降の問題について説明します。
+> このセクションでは、ピザ助手（無印）バージョン5.0.5以降の問題について説明します。
+
+#### Q: HoYoLAB / 米遊社のキャラビルド情報は Enka のキャラビルド情報と比べば？
+
+Enka のキャラビルド情報は一番正しいとは言えますが、該当 UID のショーケースで公開済みのキャラクター情報には限られております。一方、HoYoLAB / 米遊社のキャラビルド情報には該当 UID の有する全てのキャラのビルド情報が含まれております。
+
+HoYoLAB / 米遊社のキャラビルド情報には下記の制限はございます：
+
+- スターレイルでの武器（光円錐）のレベルは 20・30・40・50・60・70 の時に、該当武器はレベル突破済みかどうかとは判断できませんので、「レベル未突破」を仮りの前提として武器の推測ビルド情報を表示するようにしました。
+- 原神の一部のキャラの元素傷害増幅情報の合計結果には、キャラ自身のレベル突破による元素傷害増幅数値が含まれていないことは、一部のキャラには発生しております。従って、ゲーム内の該当キャラが「チームにはいない」状態での「ゲーム内で見えるビルド情報」をご準拠くださいませ。なお、「チーム内部のキャラたちはそれぞれの組み合わせ或いは天賦の影響のため、それぞれのビルド情報は変化している」とご注意くださいませ。
+- 原神でのキャラの天賦レベルはサーバーからの合計結果であり、「命の星座からどの天賦のレベルに影響を与えたか」とは判断できません。
 
 #### Q: iOSのロック画面ウィジェットがコンテンツを読み込まない。どうすれば修正できますか？
 
@@ -524,7 +597,7 @@ UIDが選択したサーバーに対応しているか確認してください�
 
 当該サイトが提供するExcel形式のガチャ記録フォーマットには、UIGFv4規定に従った重要な情報欄が不足しているため、この前「原神ピザ助手」にはUIGFv4対応を実装した際に、Paimon.moeの独自Excelフォーマットのサポート機能を完全に放棄しました。この機能は現在の「ピザ助手（無印）」にも実装されていません。当該サイトのガチャ記録データをUIGFv4標準に対応するアプリに読み込む必要がある場合は、Paimon.moeには「UIGFv4で記録を書き出す機能を実装なさる」よう、ご要求くださいませ。
 
-#### Q: 「星穹鉄道 UID」および「HoYoLABがホストする原神UID」のガチャ記録をどのように取得すればよいか？
+#### Q: 「星穹鉄道 UID」および「HoYoLABがホストする原神UID」のガチャ記録 URL をどのように取得すればよいか？
 
 この機能は、これらのゲームクライアント（米哈遊のクラウドゲームを含む）と米哈遊サーバー間の通信を監視し、特定のフィールドやドメインを含むURLを検出する必要があります。このツールは、通信監視を有効にするためにシステムにローカル仮想専用ネットワーク（VPN）を作成します。
 
@@ -543,6 +616,16 @@ UIDが選択したサーバーに対応しているか確認してください�
 キャプチャしたURLの有効期限は1〜2時間しかない可能性があるため、できるだけお早めにご使用くださいませ。
 
 キャプチャしたURLなどのものは個人情報です。他者と共有するかどうかは慎重に検討してください。
+
+#### Q: なぜ、iOS デバイスを再起動するたびにローカルプロファイルが消えてしまうのですか？約 30 秒後に戻る場合もありますが、それでも煩わしいです。
+
+このアプリは、デフォルトでローカルプロファイルをグループコンテナに保存します（ウィジェットのためのUserDefaultsでの複写コピーも行っております）。この問題が発生した場合は、以下の手順を実行してください：
+
+1. 「ローカルプロファイルマネージャー -> メニュー（UI の右上）」で関連するメニューオプションを使用して、すべてのローカルプロファイルをバックアップファイルとして書き出してください。ステップ 2 を完了した後、このバックアップファイルを使用してローカルプロファイルをアプリに再び読み込む必要があります。
+2. 同じメニュー内の「上級設定」->「ローカルプロファイルのストレージ場所」を「アプリコンテナ」に切り替えます。このオプションを切り替えると、アプリは自動的に終了します。
+3. ローカルプロファイルをアプリに再インポートしてください。このオプションは、ステップ 1 で述べた同じメニューにあります。
+
+これは、この問題に対する実証済みの回避策です。
 
 $ EOF.
 
