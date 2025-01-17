@@ -22,7 +22,7 @@ For cases other than the above exception: Should the User agree, the Developer s
     - The User's Spiral Abyss combat leaderboard.
     - All of the User's owned characters and their character build details.
     - The User's game UID number. **Note**: This number is used to ensure the User's data is not resubmitted and to permanently filter out any data from potential cheaters.
-    - The reserved username of the user's Snap Hutao account (Email Address).
+    - The reserved username of the user's Snap Hutao account.
 
 The collected information does not include any personally identifiable information, device details, or account information, thereby ensuring the protection of the User's privacy.
 
@@ -107,7 +107,7 @@ This privacy policy page was created at [privacypolicytemplate.net](https://priv
     - 深境螺旋の戦闘ランキング。
     - 所有せしキャラクターおよびその育成状況。
     - ゲームUID番号（重複データの提出防止および不正行為者の永続的排除を目的とす）。
-    - Snap Hutao アカウント名前としてのメールアドレス。
+    - Snap Hutao アカウント名前。
 
 当アプリにて収集せし情報は、使用者のデバイス及びアカウントに関連せぬ形で保存され、使用者のプライバシーは確保せられることとす。
 
@@ -190,7 +190,7 @@ This privacy policy page was created at [privacypolicytemplate.net](https://priv
 - 深境螺旋之战斗榜单；
 - 所拥角色及其培养情况；
 - 游戏UID数字。此数字用以防止资料重复提交，亦可永续过滤可能舞弊者之资料。
-- 使用者所指定的 Snap Hutao 使用者预留名称（电邮地址）。
+- 使用者所指定的 Snap Hutao 使用者预留名称。
 
 所上传之资讯不涉任何与使用者之设备或账号直接相关者，隐私可获保障。
 
@@ -280,7 +280,7 @@ This privacy policy page was created at [privacypolicytemplate.net](https://priv
 - 深境螺旋之戰鬥榜單；
 - 所擁角色及其培養情況；
 - 遊戲UID數字。此數字用以防止資料重複提交，亦可永續過濾可能舞弊者之資料。
-- 使用者所指定的 Snap Hutao 使用者預留名稱（電郵地址）。
+- 使用者所指定的 Snap Hutao 使用者預留名稱。
 
 所上傳之資訊不涉任何與使用者之設備或帳號直接相關者，隱私可獲保障。
 
