@@ -48,6 +48,7 @@ For cases other than the above exception: Should the User agree, the Developer s
     - The User's Spiral Abyss combat leaderboard.
     - All of the User's owned characters and their character build details.
     - The User's game UID number. **Note**: This number is used to ensure the User's data is not resubmitted and to permanently filter out any data from potential cheaters.
+    - The reserved username of the user's Snap Hutao account.
 
 The collected information does not include any personally identifiable information, device details, or account information, thereby ensuring the protection of the User's privacy.
 
@@ -89,7 +90,8 @@ This application does not transmit User data to the Developer's servers, except 
 
 3. Copyright and interpretation rights related to this Agreement belong solely to the Developer.
 
----
+
+------------------
 
 # **披萨小助手用户许可协议与免责声明**
 
@@ -141,6 +143,7 @@ This application does not transmit User data to the Developer's servers, except 
     - 深境螺旋之战斗榜单；
     - 所拥角色及其培养情况；
     - 游戏 UID 数字。此数字用以防止资料重复提交，亦可永续过滤可能舞弊者之资料。
+    - 用户所指定的 Snap Hutao 用户预留名称。
 
 所上传之资讯不涉任何与用户之设备或帐号直接相关者，隐私可获保障。
 
@@ -185,6 +188,9 @@ This application does not transmit User data to the Developer's servers, except 
 4. 本合约版权属开发者所有，保留一切解释与修改之权利。
 
 ---
+
+
+------------------
 
 # **披薩小助手使用者授權合約與免責聲明**
 
@@ -236,6 +242,7 @@ This application does not transmit User data to the Developer's servers, except 
     - 深境螺旋之戰鬥榜單；
     - 所擁角色及其培養情況；
     - 遊戲 UID 數字。此數字用以防止資料重複提交，亦可永續過濾可能舞弊者之資料。
+    - 使用者所指定的 Snap Hutao 使用者預留名稱。
 
 所上傳之資訊不涉任何與使用者之設備或帳號直接相關者，隱私可獲保障。
 
@@ -280,6 +287,9 @@ This application does not transmit User data to the Developer's servers, except 
 4. 本合約版權屬開發者所有，保留一切解釋與修改之權利。
 
 ---
+
+
+------------------
 
 # **ピザ助手アプリ使用者許諾契約及び免責声明**
 
@@ -331,6 +341,7 @@ This application does not transmit User data to the Developer's servers, except 
     - 深境螺旋の戦闘ランキング。
     - 所有せしキャラクターおよびその育成状況。
     - ゲームUID番号（重複データの提出防止および不正行為者の永続的排除を目的とす）。
+    - Snap Hutao アカウント名前。
 
 当アプリにて収集せし情報は、使用者のデバイス及びアカウントに関連せぬ形で保存され、使用者のプライバシーは確保せられることとす。
 
@@ -373,3 +384,6 @@ This application does not transmit User data to the Developer's servers, except 
 3. 本契約の著作権及び解釈権は、開発者に帰属せしものとす。
 
 ---
+
+------------------
+
