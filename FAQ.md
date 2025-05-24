@@ -45,7 +45,7 @@ Features have been removed for the following reasons:
 
 - Features where user experience cannot compete with Miyoushe / HoYoLAB app implementations, such as game statistics.
 - Features that can no longer be maintained due to developer time constraints, such as the Pizza Dictionary.
-- Features with unresolvable user experience issues, such as the Spiral Abyss Rankings.
+- Features with unresolvable user experience issues, such as the Spiral Abyss Top Lists.
 
 ## // App and Development Team
 
