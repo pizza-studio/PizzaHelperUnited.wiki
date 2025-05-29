@@ -117,7 +117,7 @@ It is recommended to log in again with the corresponding local profile. This pro
 
 Check if the UID corresponds to the server you selected (note: this refers to the Genshin Impact / Star Rail / Zenless Zone Zero UID, not the miHoYo / HoYoVerse Passport ID Number of your Miyoushe / HoYoLAB account). If you can't resolve the issue, please report it to us. Since version 5.0, The Pizza Helper will automatically attempt to determine the server when entering the UID in the local profile management screen.
 
-#### Q: How to prepare device fingerprints for a Zenless Zone Zero UID governed by Miyoushe?
+#### Q: How to prepare device fingerprints for UIDs governed by Miyoushe?
 
 (This question is irrelevant to those UIDs governed by HoYoLAB.)
 
@@ -286,7 +286,7 @@ Enka 面板的结果理论上是最准确的结果，但只能显示某个 UID �
 
 检查 UID 是否与您选择的服务器彼此对应（注意：是原神/星穹铁道/绝区零的UID，不是米游社通行证账号的 ID 数字）。如无法解决，请向我们反馈。另：披萨小助手自从 v5.0 版本开始，会在通过本地账号管理画面输入 UID 时自动尝试判定所属的服务器。
 
-#### Q: 受米游社管辖的绝区零 UID 该如何自备设备指纹？
+#### Q: 受米游社管辖的 UID 该如何自备设备指纹？
 
 该功能需要对 iOS 版米游社 App 与米哈游服务器之间的通讯进行流量监听、获取 `x-rpc-device_fp` 字段。这种工具会为系统新增本地虚拟专用网络、来完成流量监听。
 
@@ -453,7 +453,7 @@ Enka 面板的結果理論上是最準確的結果，但只能顯示某個 UID �
 
 檢查 UID 是否與您選擇的伺服器彼此對應（注意：是原神/星穹鐵道/絕區零的UID，不是米遊社通行證帳號的 ID 數字）。如無法解決，請向我們反饋。另：披薩小助手自從 v5.0 版本開始，會在藉由本機帳號管理畫面輸入 UID 時自動嘗試判定所屬的伺服器。
 
-#### Q: 受米遊社管轄的絕區零 UID 該如何自備設備指紋？
+#### Q: 受米遊社管轄的 UID 該如何自備設備指紋？
 
 該功能需要對 iOS 版米遊社 App 與米哈遊伺服器之間的通訊進行流量監聽、獲取 `x-rpc-device_fp` 字段。這種工具會為系統新增本機虛擬專用網路、來完成流量監聽。
 
@@ -615,7 +615,7 @@ iOS 18の場合：まず、ピザ助手のiCloud同期機能をオフにし、�
 
 UIDが選択したサーバーに対応しているか確認してください（注意：これは『原神』 / 『スターレイル』 / 『ゼンレスゾンゼロ』のUIDであり、米遊社アカウント・HoYoLABアカウントのID番号ではございません）。問題が解決しない場合は、報告してください。バージョン5.0以降、ピザ助手はローカルプロファイル管理画面でUIDを入力する際にサーバーを自動的に判定しようとします。
 
-#### Q: ゼンレスゾンゼロ UID（米遊社在籍）のデバイス指紋をどのように準備すればよいか？
+#### Q: UID は米遊社在籍の場合、追加情報を受け取るための特殊なデバイス指紋をどのように準備すればよいか？
 
 （この質問は、HoYoLAB在籍のUIDとは無関係です。）
 
