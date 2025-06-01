@@ -81,7 +81,7 @@ These features won't be considered to implment in at least a year. There were to
 
 ## // Technical Issues and Know-How
 
-> This section discusses issues starting from The Pizza Helper version 5.0.5.
+> This section discusses issues starting from The Pizza Helper version 5.2.1.
 
 #### Q: What's the differences among the character build information (CBI) provided by Enka and HoYoLAB / Miyoushe?
 
@@ -249,7 +249,7 @@ $ EOF.
 
 ## // 技术故障与使用方法
 
-> 本章节内容以披萨小助手 5.0.5 版开始的版本为讨论情形。
+> 本章节内容以披萨小助手 5.2.1 版开始的版本为讨论情形。
 
 #### Q: HoYoLAB / 米游社面板相对于 Enka 面板而言有何差异？
 
@@ -416,7 +416,7 @@ $ EOF.
 
 ## // 技術故障與使用方法
 
-> 本章節內容以披薩小助手 5.0.5 版開始的版本為討論情形。
+> 本章節內容以披薩小助手 5.2.1 版開始的版本為討論情形。
 
 #### Q: HoYoLAB / 米遊社面板相對於 Enka 面板而言有何差異？
 
@@ -579,7 +579,7 @@ miHoYoは課金や広告の埋め込みを許可していないため、ピザ�
 
 ## // 技術的な問題と使い方について
 
-> このセクションでは、ピザ助手（無印）バージョン5.0.5以降の問題について説明します。
+> このセクションでは、ピザ助手（無印）バージョン5.2.1以降の問題について説明します。
 
 #### Q: HoYoLAB / 米遊社のキャラビルド情報は Enka のキャラビルド情報と比べば？
 
