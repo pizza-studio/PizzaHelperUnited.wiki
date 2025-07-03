@@ -73,7 +73,7 @@ However, for iPhone models that are more than 3 years old, even if the battery h
 
 #### Q: How can I learn more about the development team or discuss other topics?
 
-You can find the development team's QQ channel and Discord channel in the "About" section of The Pizza Helper. Since April 2023, the development team has grown to three members (Lava; Bill Haku; Shiki Suen). You can click "Development Team" at the top-right corner of the "About" section to see their contact details.
+You can find the development team's QQ channel and Discord channel in the "About" section of The Pizza Helper. Since April 2023, the development team has grown to three members (Lava; Bill Haku; Shiki Suen). You can click "Development Team" at the top-right corner of the "About" section to see their contact details. Due to personal career plans, only Shiki Suen is the current development maintainer since October 1, 2024.
 
 #### Q: Any plan on implementing advanced features regarding Zenless Zone Zero? e.g. Gacha Record Management, etc.
 
@@ -163,7 +163,6 @@ This is a proven workaround for this issue.
 
 $ EOF.
 
-
 ------------------
 
 # 披萨小助手常见问题解答（FAQ）
@@ -241,7 +240,7 @@ $ EOF.
 
 #### Q: 开发团队的自我介绍呢？如何解决其他疑问和讨论其他话题？
 
-各位可以在披萨小助手的「关于」画面找到披萨小助手的 QQ 频道和 Discord 频道。从 2023 年四月开始，开发团队变成了三个人（Lava; Bill Haku; Shiki Suen）。各位可以在「关于」画面的右上角点一下「开发组」就能看到他们的联络资料。
+各位可以在披萨小助手的「关于」画面找到披萨小助手的 QQ 频道和 Discord 频道。从 2023 年四月开始，开发团队变成了三个人（Lava; Bill Haku; Shiki Suen），各位可以在「关于」画面的右上角点一下「开发组」就能看到他们的联络资料。因成员生涯计划各异的原因，从 2024 年 10 月 1 日起，该专案的程式开发由 Shiki Suen 单人维护。
 
 #### Q: 请问何时会实作与绝区零有关的进阶功能？比如抽卡记录管理之类的。
 
@@ -330,7 +329,6 @@ Enka 面板的结果理论上是最准确的结果，但只能显示某个 UID �
 
 $ EOF.
 
-
 ------------------
 
 # 披薩小助手常見問題解答（FAQ）
@@ -408,7 +406,7 @@ $ EOF.
 
 #### Q: 開發團隊的自我介紹呢？如何解決其他疑問和討論其他話題？
 
-各位可以在披薩小助手的「關於」畫面找到披薩小助手的 QQ 頻道和 Discord 頻道。從 2023 年四月開始，開發團隊變成了三個人（Lava; Bill Haku; Shiki Suen）。各位可以在「關於」畫面的右上角點一下「開發組」就能看到他們的聯絡資料。
+各位可以在披薩小助手的「關於」畫面找到披薩小助手的 QQ 頻道和 Discord 頻道。從 2023 年四月開始，開發團隊變成了三個人（Lava; Bill Haku; Shiki Suen）。各位可以在「關於」畫面的右上角點一下「開發組」就能看到他們的聯絡資料。因成員生涯計劃各異的原因，從 2024 年 10 月 1 日起，該專案的程式開發由 Shiki Suen 單人維護。
 
 #### Q: 請問何時會實作與絕區零有關的進階功能？比如抽卡記錄管理之類的。
 
@@ -497,7 +495,6 @@ Enka 面板的結果理論上是最準確的結果，但只能顯示某個 UID �
 
 $ EOF.
 
-
 ------------------
 
 # ピザ助手 FAQ
@@ -575,7 +572,7 @@ miHoYoは課金や広告の埋め込みを許可していないため、ピザ�
 
 #### Q: 開発チームについてもっと知りたい、または他のトピックについて話し合いたいですか？
 
-開発チームのQQチャンネルやDiscordチャンネルは、ピザ助手の「設定」セクションにございます。2023年4月から、開発チームは3人のメンバー（Lava、Bill Haku、Shiki Suen）で構成されています。「設定」セクションの右上隅にある「開発チーム」をクリックすると、彼らの連絡先情報を見ることができます。
+開発チームのQQチャンネルやDiscordチャンネルは、ピザ助手の「設定」セクションにございます。2023年4月から、開発チームは3人のメンバー（Lava、Bill Haku、Shiki Suen）で構成されています。「設定」セクションの右上隅にある「開発チーム」をクリックすると、開発チームメンバーたちの連絡先情報を見ることができます。生涯の計画はみんなそれぞれであるため、2024年10月からメンテナンスをする開発者は Shiki Suen 一人になりました。
 
 ## // 技術的な問題と使い方について
 
@@ -660,7 +657,6 @@ UIDが選択したサーバーに対応しているか確認してください�
 これは、この問題に対する実証済みの回避策です。
 
 $ EOF.
-
 
 ------------------
 
