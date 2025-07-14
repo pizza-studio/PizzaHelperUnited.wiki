@@ -47,6 +47,10 @@ Features have been removed for the following reasons:
 - Features that can no longer be maintained due to developer time constraints, such as the Pizza Dictionary.
 - Features with unresolvable user experience issues, such as the Spiral Abyss Top Lists.
 
+#### Q: After upgrading this app from the App Store, why have many features disappeared? Now only the data export function remains?
+
+Starting from v5.5.0 (v5.5.1 for watchOS app), this software has reintroduced its installability for OS21 ~ OS23 (i.e., iOS 14 ~ 16 and macOS 11 ~ 13) to replace deprecated legacy versions. This decision was made due to security concerns in older versions (v4.x and earlier) and our inability to address them through other means. Considering the unique needs of OS23 users, we have backported some core features to OS23 (iOS 16.2+, macOS 13.0+, watchOS 9.2+) and later. However, SwiftUI remains highly unstable on these OS versions, which may cause operational issues. If your usage requirements and budget permit, please switch to a device supporting at least OS24+.
+
 ## // App and Development Team
 
 #### Q: I am a refugee of the Pizza Helper for HSR. What should I be aware of when migrating to this new app?
@@ -163,6 +167,7 @@ This is a proven workaround for this issue.
 
 $ EOF.
 
+
 ------------------
 
 # 披萨小助手常见问题解答（FAQ）
@@ -213,6 +218,10 @@ $ EOF.
 - 与米游社 / HoYoLAB 既定功能重复、且无法在使用体验上做得比米游社 / HoYoLAB 更好的功能。例：游戏统计。
 - 开发团队时间精力有限而无法维护的功能。例：披萨辞典。
 - 有多种因素导致产品体验永远都无法做好、且没有可维护性的功能。例：深境螺旋榜单。
+
+#### Q: 为什么我在商店升级了这个软件之后，很多功能反而不见了？甚至只有导出资料的功能？
+
+本软件从 5.5.0 开始（watchOS App 则自 5.5.1 版本开始）恢复了对 OS21 ~ OS23 (也就是 iOS 14 ~ 16 和 macOS 11 ~ 13) 的可安装性，借此替换掉那些被放弃维护的旧版。这个决定是因为旧版（v4.x 为止的版本）有一些与资讯安全有关的疑虑、且我们没有其他手段可以干预。考虑到 OS23 用户群体的特殊性，我们仍向下移植了一些基础功能给 OS23 (iOS 16.2+, macOS 13.0+, watchOS 9.2+) 开始的用户使用。但 SwiftUI 在这些版本的系统内仍旧非常不成熟，难免会有使用上的故障。如果您的使用需求情形与经济能力允许的话，请换用至少支持 OS24+ 的设备。
 
 ## // App 与开发团队
 
@@ -329,6 +338,7 @@ Enka 面板的结果理论上是最准确的结果，但只能显示某个 UID �
 
 $ EOF.
 
+
 ------------------
 
 # 披薩小助手常見問題解答（FAQ）
@@ -379,6 +389,10 @@ $ EOF.
 - 與米遊社 / HoYoLAB 既定功能重複、且無法在使用體驗上做得比米遊社 / HoYoLAB 更好的功能。例：遊戲統計。
 - 開發團隊時間精力有限而無法維護的功能。例：披薩辭典。
 - 有多種因素導致產品體驗永遠都無法做好、且沒有可維護性的功能。例：深境螺旋榜單。
+
+#### 問：為什麼我在商店升級這個軟體後，很多功能反而消失了？甚至只剩匯出資料的功能？
+
+自 5.5.0 版本起（watchOS App 則自 5.5.1 版本起），本軟體恢復了對 OS21 ~ OS23（即 iOS 14 ~ 16 與 macOS 11 ~ 13）的安裝支援，以取代已被棄用的舊版。此決策源於舊版（v4.x 及更早版本）存在資安疑慮，且我們無法透過其他手段介入處理。考量到 OS23 使用者群體的特殊性，我們仍為 OS23（iOS 16.2+/macOS 13.0+/watchOS 9.2+）以上使用者移植了部分基礎功能。但 SwiftUI 在這些系統版本中仍極不成熟，難免存在使用故障。若您的使用需求與經濟能力允許，請更換至少支援 OS24+ 的設備。
 
 ## // App 與開發團隊
 
@@ -495,6 +509,7 @@ Enka 面板的結果理論上是最準確的結果，但只能顯示某個 UID �
 
 $ EOF.
 
+
 ------------------
 
 # ピザ助手 FAQ
@@ -545,6 +560,10 @@ $ EOF.
 - ゲーム統計情報など、米游社 / HoYoLABアプリの実装と比べてユーザー体験が劣る機能。
 - 開発者の時間的制約により、メンテナンスが困難となった機能（例：ピザ辞典）。
 - 深境螺旋ランキングなど、ユーザー体験の課題が解決できない機能。
+
+#### Q: App Store でこのソフトをアップグレードした後、なぜ多くの機能が消えたのですか？データのエクスポート機能しか残っていません。
+
+バージョン5.5.0以降（watchOSアプリは5.5.1以降）、当アプリはOS21～OS23（iOS 14～16およびmacOS 11～13）へのインストールを再サポートし、メンテナンスが終了した旧版を置き換えます。この決定は、旧版（v4.x以前）に存在するセキュリティ上の懸念事項への介入手段が他にないためです。OS23ユーザー層の特殊性を考慮し、OS23（iOS 16.2+/macOS 13.0+/watchOS9.2+）以降のユーザー向けに一部基本機能を移植しました。ただしSwiftUIはこれらのシステムバージョンでは未成熟であり、動作障害が発生する可能性があります。使用ニーズと経済状況が許す場合は、OS24+以上をサポートするデバイスへの切り替えをお願いします。
 
 ## // アプリと開発チーム
 
@@ -657,6 +676,7 @@ UIDが選択したサーバーに対応しているか確認してください�
 これは、この問題に対する実証済みの回避策です。
 
 $ EOF.
+
 
 ------------------
 
