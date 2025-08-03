@@ -165,6 +165,41 @@ The Pizza Helper uses Group Containers to storage local profiles by default (wit
 
 This is a proven workaround for this issue.
 
+#### Q: What is the Standard Hit Rate Confidence feature in gacha statistics?
+
+The Standard Hit Rate Confidence feature in The Pizza Helper provides a reliability indicator for the standard item hit rate calculation in gacha games. This feature helps users understand how trustworthy their gacha statistics are based on the amount of available data.
+
+**Confidence Levels and Thresholds:**
+
+The confidence is determined by the number of relevant 5-star pulls available for analysis:
+
+- **High confidence**: ≥10 cases - The calculated standard hit rate is highly reliable
+- **Medium confidence**: 5-9 cases - The calculated standard hit rate has moderate reliability
+- **Low confidence**: 3-4 cases - The calculated standard hit rate has limited reliability
+- **Insufficient data**: <3 cases - Not enough data to provide a meaningful calculation
+
+**How to Interpret Confidence Levels:**
+
+- **High confidence** results can be trusted for making gameplay decisions
+- **Medium confidence** results provide useful guidance but should be considered alongside other factors
+- **Low confidence** results should be interpreted cautiously as they may not be representative
+- **Insufficient data** indicates you need more gacha pulls before meaningful statistics can be calculated
+
+**Common Reasons for Insufficient Confidence:**
+
+- Too few 5-star pulls in your gacha history
+- Incomplete gacha record (missing historical data)
+- Recently started recording gacha pulls
+- Statistical result exceeds theoretical bounds (>50%)
+
+**Technical Details:**
+
+When you see a confidence indicator in the gacha statistics section, you can tap it to view a detailed explanation. This will display a message window explaining the confidence indicator-related information.
+
+The confidence calculation takes into account the complexity of gacha mechanics, including pity systems and the distinction between standard and limited items, ensuring that the reliability assessment reflects the actual statistical significance of your data.
+
+Note: Even when "High confidence" comes out, the final interpretation rights still belong to miHoYo, and miHoYo also has the final interpretation rights for probability calculation methods, which override this app's calculation methods.
+
 $ EOF.
 
 
@@ -335,6 +370,41 @@ Enka 面板的结果理论上是最准确的结果，但只能显示某个 UID �
 3. 将本地账号导入到披萨小助手内。此选项位于步骤 1 所述的选单中。
 
 这是针对此问题的一个经过验证的解决方法。
+
+#### Q: 抽卡统计中的「常驻命中率可信度」功能是什么？
+
+披萨小助手的「常驻命中率可信度」功能为抽卡游戏中的常驻物品命中率计算提供可靠性指标。此功能帮助用户根据可用数据量了解其抽卡统计的可信程度。
+
+**可信度级别与阈值：**
+
+可信度由可用于分析的相关五星抽取次数决定：
+
+- **可信度高**：≥10次 - 计算出的常驻命中率高度可靠
+- **可信度中等**：5-9次 - 计算出的常驻命中率具有中等可靠性
+- **可信度低**：3-4次 - 计算出的常驻命中率可靠性有限
+- **数据量不足**：<3次 - 数据不足以提供有意义的计算
+
+**如何解读可信度级别：**
+
+- **可信度高**的结果可放心用于制定游戏决策
+- **可信度中等**的结果提供有用指导，但应结合其他因素考虑
+- **可信度低**的结果应谨慎解读，因为可能不具代表性
+- **数据量不足**表示您需要更多抽卡次数才能计算出有意义的统计数据
+
+**可信度不足的常见原因：**
+
+- 抽卡历史中五星抽取次数太少
+- 抽卡记录不完整（缺少历史数据）
+- 最近才开始记录抽卡次数
+- 统计结果超出理论上限（>50%）
+
+**技术细节：**
+
+当您在抽卡统计部分看到可信度指标时，可以点击它查看详细说明。这会弹出一个消息窗口来解释与可信度指标有关的说明。
+
+可信度计算考虑了抽卡机制的复杂性，包括保底系统以及常驻物品与限定物品的区别，确保可靠性评估反映您数据的实际统计意义。
+
+注意：即便「可信度高」，最终解释权仍旧在米哈游，且米哈游对概率的计算方法也拥有最终解释权、凌驾在本软件的计算方法之上。
 
 $ EOF.
 
@@ -507,6 +577,41 @@ Enka 面板的結果理論上是最準確的結果，但只能顯示某個 UID �
 
 這是針對此問題的一個經過驗證的解決方法。
 
+#### Q: 抽卡統計中的「常駐命中率可信度」功能是什麼？
+
+披薩小助手的「常駐命中率可信度」功能為抽卡遊戲中的常駐物品命中率計算提供可靠性指標。此功能幫助使用者根據可用資料量了解其抽卡統計的可信程度。
+
+**可信度級別與閾值：**
+
+可信度由可用於分析的相關五星抽取次數決定：
+
+- **可信度高**：≥10次 - 計算出的常駐命中率高度可靠
+- **可信度中等**：5-9次 - 計算出的常駐命中率具有中等可靠性
+- **可信度低**：3-4次 - 計算出的常駐命中率可靠性有限
+- **資料筆數不足**：<3次 - 資料不足以提供有意義的計算
+
+**如何解讀可信度級別：**
+
+- **可信度高**的結果可放心用於制定遊戲決策
+- **可信度中等**的結果提供有用指導，但應結合其他因素考慮
+- **可信度低**的結果應謹慎解讀，因為可能不具代表性
+- **資料筆數不足**表示您需要更多抽卡次數才能計算出有意義的統計資料
+
+**可信度不足的常見原因：**
+
+- 抽卡歷史中五星抽取次數太少
+- 抽卡記錄不完整（缺少歷史資料）
+- 最近才開始記錄抽卡次數
+- 統計結果超出理論上限（>50%）
+
+**技術細節：**
+
+當您在抽卡統計部分看到可信度指標時，可以點擊它檢視詳細說明。這會彈出一個訊息視窗來解釋與可信度指標有關的說明。
+
+可信度計算考慮了抽卡機制的複雜性，包括保底系統以及常駐物品與限定物品的區別，確保可靠性評估反映您資料的實際統計意義。
+
+注意：即便「可信度高」，最終解釋權仍舊在米哈遊，且米哈遊對概率的計算方法也擁有最終解釋權、凌駕在敝軟體的計算方法之上。
+
 $ EOF.
 
 
@@ -674,6 +779,41 @@ UIDが選択したサーバーに対応しているか確認してください�
 3. ローカルプロファイルをアプリに再びお読み込みください。このオプションは、ステップ 1 で述べた同じメニューにあります。
 
 これは、この問題に対する実証済みの回避策です。
+
+#### Q: ガチャ統計の「通常アイテム命中率信憑度」機能とは何ですか？
+
+当アプリの「通常アイテム命中率信憑度」機能は、ガチャゲームにおける通常アイテム命中率計算の信頼性指標を提供します。この機能は、利用可能なデータ量に基づいて、ガチャ統計の信頼度をユーザーが理解するのに役立ちます。
+
+**信憑度レベルと閾値：**
+
+信憑度は、分析に利用可能な関連する5星獲得回数によって決定されます：
+
+- **信憑度高**：≥10回 - 計算された通常命中率は高度に信頼できる
+- **信憑度中**：5-9回 - 計算された通常命中率は中程度の信頼性を持つ
+- **信憑度低**：3-4回 - 計算された通常命中率の信頼性は限定的
+- **データ不足**：<3回 - 意味のある計算を提供するには十分なデータがない
+
+**信憑度レベルの解釈方法：**
+
+- **信憑度高**の結果は、ゲームプレイの決定に信頼して使用できる
+- **信憑度中**の結果は有用なガイダンスを提供するが、他の要因と併せて考慮すべき
+- **信憑度低**の結果は、代表的でない可能性があるため慎重に解釈すべき
+- **データ不足**は、意味のある統計を計算する前により多くのガチャ回数が必要であることを示す
+
+**信憑度不足の一般的な理由：**
+
+- ガチャ履歴の5星獲得回数が少なすぎる
+- 不完全なガチャ記録（履歴データの欠如）
+- 最近ガチャ記録を開始したばかり
+- 統計結果が理論上限値（50%）を超えている
+
+**技術詳細：**
+
+ガチャ統計セクションで信憑度指標を見る際、それをタップして詳細な説明を表示できます。これにより、信憑度指標に関する説明を示すメッセージウィンドウがポップアップします。
+
+信憑度計算は、天井システムや通常アイテムと限定アイテムの区別を含むガチャメカニクスの複雑性を考慮に入れ、信頼性評価がデータの実際の統計的意義を反映することを保証します。
+
+注意：「信憑度高」が出たとしても、最終的な解釈権は株式会社米哈遊にあり、米哈遊社は確率の計算方法についても最終的な解釈権を持ち、当アプリの計算方法よりも優先されます。
 
 $ EOF.
 
