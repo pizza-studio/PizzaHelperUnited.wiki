@@ -10,7 +10,7 @@ Upon acceptance of this Agreement, the User is bound by all its terms, including
 
 ---
 
-### **Article 1: Usage Rules**
+#### Article 1: Usage Rules
 
 1. The User acknowledges and agrees that this application serves solely as a platform for sharing, transmitting, and accessing information. The User is responsible for their actions, including the content they transmit and the consequences thereof. The User must evaluate the accuracy, completeness, and usefulness of the content and bear any risks arising from its use. The Developer is not responsible for any damages caused by User actions.
 
@@ -36,7 +36,7 @@ Upon acceptance of this Agreement, the User is bound by all its terms, including
 
 ---
 
-### **Article 2: Privacy Protection**
+#### Article 2: Privacy Protection
 
 This application requires submitting the UID number to query the in-game character showcase information through Enka Networks' public query service. The UID number itself can only be used to locate the corresponding player within the Mihoyo game and cannot be used by anyone outside of Mihoyo, Inc. to reverse-engineer the player's true identity. However, the UID may reveal the country or region of the game server the player is located on. It is important to note that, as Enka Networks is a public query service, the character nickname and signature obtained through the given UID might expose the player's personal privacy, depending on the information they have included in their nickname and signature. Since this information is voluntarily made public by the player in the game, the Developer of this application do not bear any responsibility in this regard.
 
@@ -62,15 +62,15 @@ This application does not transmit User data to the Developer's servers, except 
 
 ---
 
-### **Article 3: Trademarks and Intellectual Property**
+#### Article 3: Trademarks and Intellectual Property
 
 1. Except for specially indicated content, image materials used in this application are owned by MiHoYo Co., Ltd. (in Shanghai, the People's Republic of China), who retain full rights to these assets. Other trademarks, service names, or developer logos are owned by the Developer. The User shall not use or reproduce any trademarks, logos, or materials belonging to the Developer without prior written consent.
 
 ---
 
-### **Article 4: Legal Liability and Disclaimer**
+#### Article 4: Legal Liability and Disclaimer
 
-1. The User agrees to indemnify the Developer and its partners against claims, damages, and expenses, including legal fees, arising from the User’s violation of this Agreement.
+1. The User agrees to indemnify the Developer and its partners against claims, damages, and expenses, including legal fees, arising from the User’s violation of this Agreement. This indemnification obligation includes, but is not limited to, violations specified in Article 5 regarding data authenticity and the display of fraudulent data.
 
 2. The Developer is not liable for losses caused by communication line failures, technical issues, or force majeure events, such as natural disasters, strikes, or other unforeseeable events.
 
@@ -82,7 +82,17 @@ This application does not transmit User data to the Developer's servers, except 
 
 ---
 
-### **Article 5: Miscellaneous**
+#### Article 5: Data Authenticity and Liability
+
+1. **Authenticity Declaration**: The User acknowledges and agrees that all data, information, and content displayed by this application originates from the User's own actions. The Developer makes no representation or warranty regarding the accuracy, completeness, authenticity, or reliability of such user display data. The Developer bears no responsibility for the authenticity of any data displayed within the application.
+
+2. **Prohibition of Forged Data**: Users are strictly prohibited from processing any forged, falsified, manipulated, or artificially generated fraudulent statistical data through this application. Users who violate this prohibition by displaying fraudulent statistical data shall bear full legal liability for such violations in accordance with Article 4.1 of this Agreement, and the Developer reserves the right to pursue all available legal remedies against such users, including but not limited to civil and criminal liability.
+
+3. **Disclaimer of Data-Related Disputes**: The Developer expressly disclaims any responsibility for disputes, conflicts, damages, or legal issues arising from questions of statistical data authenticity, accuracy, or legitimacy. Users acknowledge that any disputes regarding the authenticity or validity of statistical data displayed within the application are solely the responsibility of the users involved, and the Developer shall not be held liable for any consequences resulting from such disputes.
+
+---
+
+#### Article 6: Miscellaneous
 
 1. The Developer reminds the User of the liability exemptions contained herein and encourages minors to review this Agreement with their guardians. This Agreement is governed by the laws of the People's Republic of China. Any disputes arising under this Agreement shall be resolved in the Developer's local court.
 
@@ -105,7 +115,7 @@ This application does not transmit User data to the Developer's servers, except 
 
 ---
 
-### 第一条 使用规则
+#### 第一条 使用规则
 
 1. 用户确认并同意，敝应用程序仅提供资讯分享、传送及获取平台，用户须对自身行为负责，包括其传送之内容及因此产生之后果。用户应自行判断应用程序内容之准确性、完整性与实用性，并承担因此使用所产生之风险。开发者对于因用户行为所导致之任何损害不承担任何责任。
 
@@ -131,7 +141,7 @@ This application does not transmit User data to the Developer's servers, except 
 
 ---
 
-### 第二条 隐私保护
+#### 第二条 隐私保护
 
 敝应用在借由 Enka Networks 的公开查询服务查询指定 UID 的游戏内角色展柜资讯时，会需要送出 UID 数字来作为查询依据。UID 数字本身只可能被用来在对应的米哈游游戏内部定位到具体的玩家，却无法用来被米哈游股份有限公司以外的人士用任何手段逆向推定出玩家的真实身分。但 UID 可能会泄露该玩家所处的游戏服务器的所在国家或地区。需要注意的是，因为 Enka Networks 是公共查询服务，所以 Enka Networks 借由给定的 UID 查询到的结果当中的角色昵称与签名可能会泄露该玩家的个人隐私，且这个情况取决于该玩家在昵称与个人签名里面记入了什么内容。由于这些本来就属于玩家在游戏内主动公开的资讯，所以敝应用的开发者不承担与此有关的责任。
 
@@ -157,15 +167,15 @@ This application does not transmit User data to the Developer's servers, except 
 
 ---
 
-### 第三条 商标与知识产权
+#### 第三条 商标与知识产权
 
 1. 除特定标注外，敝应用程序之图像素材来自米哈游网络科技股份有限公司，该公司保有素材之一切权利。应用程序中涉及之开发者标志、商标及服务名称，属开发者之智慧财产，未经书面同意，不得使用或向他人表示拥有展示、使用或处理标志之权利。
 
 ---
 
-### 第四条 法律责任与免责
+#### 第四条 法律责任与免责
 
-1. 用户违反本合约条款，造成第三方索赔、需求或损失（包括律师费），应赔偿开发者及合作伙伴，并使之免受损害。
+1. 用户违反本合约条款，造成第三方索赔、需求或损失（包括律师费），应赔偿开发者及合作伙伴，并使之免受损害。此赔偿义务包括但不限于第五条所规定之数据真实性及虚假数据展示相关违约行为。
 
 2. 开发者不对因通信线路中断、技术问题、系统不稳定或不可抗力原因所造成之损失承担责任。
 
@@ -177,7 +187,17 @@ This application does not transmit User data to the Developer's servers, except 
 
 ---
 
-### 第五条 其他条款
+#### 第五条 数据真实性与责任承担
+
+1. **真实性声明条款**：使用者确认并同意，敝应用程序所展示之一切数据、资讯及内容，均源自使用者自身的行为。开发者对此类使用者展示数据之准确性、完整性、真实性及可靠性概不作任何明示或暗示之陈述与保证。开发者对于应用程序内所展示数据之真实性不承担任何责任。
+
+2. **伪造数据禁止条款**：使用者严禁以敝应用程序处理任何伪造、篡改、操纵或人工生成之虚假统计数据。违反此项禁令而展示虚假统计数据之使用者，应对此类违法行为承担全部法律责任，此责任承担依据本合约第四条第1款执行，开发者保留追究其民事及刑事责任等一切法律救济手段之权利。
+
+3. **数据争议免责条款**：开发者明确声明，对于因统计数据真实性、准确性或合法性问题而引发之争议、冲突、损害或法律纠纷，概不承担任何责任。使用者确认，应用程序内所展示的统计数据的真实性或有效性之相关争议，均属使用者个人责任范畴，开发者对此类争议所产生之任何后果概不负责。
+
+---
+
+#### 第六条 其他条款
 
 1. 开发者提醒用户注意合约中之免责条款，未成年人应由法定监护人陪同审阅。本合约最终解释及修改权归开发者所有。
 
@@ -204,7 +224,7 @@ This application does not transmit User data to the Developer's servers, except 
 
 ---
 
-### 第一條 使用規則
+#### 第一條 使用規則
 
 1. 使用者確認並同意，敝應用程式僅提供資訊分享、傳送及獲取平台，使用者須對自身行為負責，包括其傳送之內容及因此產生之後果。使用者應自行判斷應用程式內容之準確性、完整性與實用性，並承擔因此使用所產生之風險。開發者對於因使用者行為所導致之任何損害不承擔任何責任。
 
@@ -230,7 +250,7 @@ This application does not transmit User data to the Developer's servers, except 
 
 ---
 
-### 第二條 隱私保護
+#### 第二條 隱私保護
 
 敝應用在藉由 Enka Networks 的公開查詢服務查詢指定 UID 的遊戲內角色展櫃資訊時，會需要送出 UID 數字來作為查詢依據。UID 數字本身只可能被用來在對應的米哈遊遊戲內部定位到具體的玩家，卻無法用來被米哈遊股份有限公司以外的人士用任何手段逆向推定出玩家的真實身分。但 UID 可能會洩露該玩家所處的遊戲伺服器的所在國家或地區。需要注意的是，因為 Enka Networks 是公共查詢服務，所以 Enka Networks 藉由給定的 UID 查詢到的結果當中的角色暱稱與簽名可能會洩露該玩家的個人隱私，且這個情況取決於該玩家在暱稱與個人簽名裡面記入了什麼內容。由於這些本來就屬於玩家在遊戲內主動公開的資訊，所以敝應用的開發者不承擔與此有關的責任。
 
@@ -256,15 +276,15 @@ This application does not transmit User data to the Developer's servers, except 
 
 ---
 
-### 第三條 商標與智慧財產權
+#### 第三條 商標與智慧財產權
 
 1. 除特定標註外，敝應用程式之圖像素材來自米哈遊網絡科技股份有限公司，該公司保有素材之一切權利。應用程式中涉及之開發者標誌、商標及服務名稱，屬開發者之智慧財產，未經書面同意，不得使用或向他人表示擁有展示、使用或處理標誌之權利。
 
 ---
 
-### 第四條 法律責任與免責
+#### 第四條 法律責任與免責
 
-1. 使用者違反本合約條款，造成第三方索賠、需求或損失（包括律師費），應賠償開發者及合作夥伴，並使之免受損害。
+1. 使用者違反本合約條款，造成第三方索賠、需求或損失（包括律師費），應賠償開發者及合作夥伴，並使之免受損害。此賠償義務包括但不限於第五條所規定之資料真實性及虛假資料展示相關違約行為。
 
 2. 開發者不對因通信線路中斷、技術問題、系統不穩定或不可抗力原因所造成之損失承擔責任。
 
@@ -276,7 +296,17 @@ This application does not transmit User data to the Developer's servers, except 
 
 ---
 
-### 第五條 其他條款
+#### 第五條 資料真實性與責任承擔
+
+1. **真實性聲明條款**：使用者確認並同意，敝應用程式所展示之一切資料、資訊及內容，均源自使用者自身的行為。開發者對此類使用者展示資料之準確性、完整性、真實性及可靠性概不作任何明示或暗示之陳述與保證。開發者對於應用程式內所展示資料之真實性不承擔任何責任。
+
+2. **偽造資料禁止條款**：使用者嚴禁以敝應用程式處理任何偽造、篡改、操縱或人工生成之虛假統計資料。違反此項禁令而展示虛假統計資料之使用者，應對此類違法行為承擔全部法律責任，此責任承擔依據本合約第四條第1款執行，開發者保留追究其民事及刑事責任等一切法律救濟手段之權利。
+
+3. **資料爭議免責條款**：開發者明確聲明，對於因統計資料真實性、準確性或合法性問題而引發之爭議、衝突、損害或法律糾紛，概不承擔任何責任。使用者確認，應用程式內所展示的統計資料的真實性或有效性之相關爭議，均屬使用者個人責任範疇，開發者對此類爭議所產生之任何後果概不負責。
+
+---
+
+#### 第六條 其他條款
 
 1. 開發者提醒使用者注意合約中之免責條款，未成年人應由法定監護人陪同審閱。本合約最終解釋及修改權歸開發者所有。
 
@@ -295,23 +325,23 @@ This application does not transmit User data to the Developer's servers, except 
 
 > 本書の全ての翻訳は参考のためのみ提供され、簡体字中国語の原本のみが法的効力を有す。
 
-使用者各位、本「ピザ助手アプリ使用者許諾契約及び免責声明」（以下「本契約」という）の内容を慎重に読了し、充分に理解することを要請す。特に、開発者の責任免除条項及び使用者の権利に関する制限条項について留意すべきである。未成年者は法定後見人の同伴の下、これを読了すべし。本契約の諸条件に同意しない場合、当アプリ及び関連サービスを利用せしことはできぬものとす。使用者が本サービスを利用する際は、本契約に拘束されることを承認したものと見なされる。
+使用者各位、本「ピザ助手アプリ使用者許諾契約及び免責声明」（以下「本契約」という）の内容を慎重に読了し、充分に理解せんことを要請す。特に、開発者の責任免除条項及び使用者の権利に関する制限条項について留意すべきである。未成年者は法定後見人の同伴の下、これを読了すべし。本契約の諸条件に同意しない場合、当アプリケーション（略称「当アプリ」）及び関連サービスを利用せしことはできぬものとす。使用者が本サービスを利用する際は、本契約に拘束されることを承認したものと見なされる。
 
 本契約は、貴殿（以下「使用者」と称す）と本チーム（以下「開発者」と称す）との間におけるアプリ利用に関する契約であり、両者の権利義務を明記せしものである。「使用者」とは、本サービスをダウンロード、使用または閲覧する個人または団体を指す。
 
-使用者が本契約を受諾した時点で、その全ての条項に拘束されることとなり、開発者はサービス条項を随時修正せし権利を有することに同意す。開発者は本契約を改訂し、新たな条項は告知なく効力を生ずる。使用者は常にアプリ内で最新の契約を確認すべきである。修正後の条項に同意しない場合、速やかにサービスの利用を中止すること。引き続き利用せし場合は、修正条項に同意したものとみなされる。
+使用者が本契約を受諾した時点で、その全ての条項に拘束されることとなり、開発者はサービス条項を随時修正せし権利を有することに同意す。開発者は本契約を改訂し、新たな条項は告知なく効力を生ずる。使用者は常にアプリ内で最新の契約を確認すべきである。修正後の条項に同意しない場合、速やかにサービスの利用を中止すべし。引き続き利用せし場合は、修正条項に同意したものとみなされる。
 
 ---
 
 #### 第1条 使用規則
 
-1. 使用者は、当アプリが情報共有、送信及び取得のためのプラットフォームであることを理解し、自身の行為について全責任を負うものとす。使用者は、正確性、完全性及び有用性について自己判断に基づき内容を利用し、それに起因せしリスクを負担することを承諾す。開発者は使用者の行為による損害について一切責任を負わぬ。
+1. 使用者は、当アプリが情報共有、送信及び取得のためのプラットフォームであることを理解し、自身の行為について全責任を負うものとす。使用者は、正確性、完全性及び有用性について自己判断に基づき内容を利用し、それに起因せしリスクを負担せんことを承諾す。開発者は使用者の行為による損害について一切責任を負わぬ。
 
 2. 当アプリ内または本サービスを通じて発信された内容は、開発者の意見を反映せしものではなく、開発者はその内容に関し一切の責任を負わぬ。使用者は、送信せし情報の真実性、合法性、無害性及び有効性について全責任を負い、法的責任を全うせしものとす。
 
 3. 開発者は業務上の必要に応じ、通知なくサービス内容を変更、停止、制限又は終了せし権利を有し、使用者はそのリスクを承諾す。
 
-4. 当アプリには広告が含まれることがあり、使用者は開発者及び第三者の広告が表示されることを了承せしものとす。
+4. 当アプリには広告が含まれ得、使用者は開発者及び第三者の広告が表示されることを了承せしものとす。
 
 5. 使用者は、当アプリ及びそのサービスを用いて、以下の行為を行うことを禁ず。また、以下の内容をアップロード、複製、または伝播せしことを禁ず。
 
@@ -331,9 +361,9 @@ This application does not transmit User data to the Developer's servers, except 
 
 #### 第2条 プライバシー保護
 
-当アプリでは、Enka Networksの公開検索サービスを通じて、指定せしUIDのゲーム内キャラクター情報を照会せしため、ユーザーよりUID番号を送信せし必要がある。なお、このUID番号は、特定のプレイヤーを米哈遊（miHoYo）ゲーム内にて識別せしためのみに使用され、これにより他者がそのプレイヤーの身元を逆に特定せしことは不可能に有す。しかしながら、UID番号がそのプレイヤーの所属せしゲームサーバーの国または地域を示唆せし可能性があることを、使用者は予め理解しなければならぬ。Enka Networksは公共の検索サービスにて、UIDに基づき取得せしキャラクターのニックネームやサイン等の情報が、プレイヤーの個人情報を漏洩せし恐れがあることに留意せよ。これらの情報はすべて、プレイヤーがゲーム内にて積極的に公開せしものであり、当方はその内容に対し一切の責任を負わぬ。
+当アプリでは、Enka Networksの公開検索サービスを通じて、指定せしUIDのゲーム内キャラクター情報を照会せしため、ユーザーよりUID番号を送信せし必要がある。なお、このUID番号は、特定のプレイヤーを米哈遊（miHoYo）ゲーム内にて識別せしためのみに使用され、これにより他者がそのプレイヤーの身元を逆に特定せしことは不可能に有す。しかしながら、UID番号がそのプレイヤーの所属せしゲームサーバーの国または地域を示唆する虞あることを、使用者は予め理解しなければならぬ。Enka Networksは公共の検索サービスにて、UIDに基づき取得せしキャラクターのニックネームやサイン等の情報が、プレイヤーの個人情報を漏洩せし恐れがあることに留意せよ。これらの情報はすべて、プレイヤーがゲーム内にて積極的に公開せしものであり、当方はその内容に対し一切の責任を負わぬ。
 
-上記の例の他、使用者が同意せし上で、開発者は当アプリ（v5.1.5 まで）を経由して、以下に示す情報を収集せし場合があることを申し添え申す。
+上記の例の他、使用者が同意せし上で、開発者は当アプリ（v5.1.5 まで）を経由して、以下に示す情報を収集する場合もあることを申し添え申す。
 
 - 深境螺旋において満星を達成せし場合のデータ：
 
@@ -345,7 +375,7 @@ This application does not transmit User data to the Developer's servers, except 
 
 当アプリにて収集せし情報は、使用者のデバイス及びアカウントに関連せぬ形で保存され、使用者のプライバシーは確保せられることとす。
 
-他の情報は、次の三つの場所にのみ保存せし可能性がある：
+他の情報は、次の三つの場所にのみ保存さるべし：
 
 - 使用者が当アプリを使用せしApple製のデジタルデバイス。
 - 使用者のApple IDに紐づけられしiCloud個人クラウド空間。
@@ -363,7 +393,7 @@ This application does not transmit User data to the Developer's servers, except 
 
 #### 第4条 法的責任及び免責事項
 
-1. 使用者は、本契約の違反に起因して発生した請求又は損害（法的費用を含む）について、開発者及びそのパートナーを補償せしことに同意す。
+1. 使用者は、本契約の違反に起因して発生した請求又は損害（法的費用を含む）について、開発者及びそのパートナーを補償せしことに同意す。此の補償義務は、第5条に規定されたデータの真実性及び虚偽データの展示に関する違反を含むが、これに限定されぬものとす。
 
 2. 通信回線の不具合、技術的な問題又は不可抗力により生じた損失について、開発者は責任を負わぬ。
 
@@ -375,7 +405,17 @@ This application does not transmit User data to the Developer's servers, except 
 
 ---
 
-#### 第5条 雑則
+#### 第5条 データの真実性及び責任に関する条項
+
+1. **真実性表明条項**：使用者は、当アプリにて表示される一切のデータ、情報及び内容が、使用者自身の行為に由来するものであることを確認し、これに同意するものとす。開発者は、斯かる使用者展示データの正確性、完全性、真実性及び信頼性について、明示的又は暗示的を問わず、一切の表明又は保証を行わぬものとす。開発者は、当アプリ内に表示されるデータの真実性について、何らの責任をも負わぬものとす。
+
+2. **偽造データ禁止条項**：使用者は、当アプリにて偽造、改竄、操作又は人工的に生成された虚偽の統計データを処理せんことを厳に禁ずるものとす。斯かる禁止に違反して虚偽統計データを展示せし使用者は、当該違法行為について全面的法的責任を負うものとし、此の責任は本契約第4条第1項に従い負うものとし、開発者は民事及び刑事責任を含むがこれに限らない一切の法的救済手段を追求する権利を留保するものとす。
+
+3. **データ関連紛争免責条項**：開発者は、統計データの真実性、正確性又は適法性に関する問題より生ずる紛争、対立、損害又は法的問題について、明示的に一切の責任を免れるものとす。使用者は、当アプリ内に展示される統計データの真実性又は有効性に関連する紛争が、専ら関与せし使用者の責任であることを確認し、開発者は斯かる紛争より生ずる一切の結果について責任を負わぬものとす。
+
+---
+
+#### 第6条 雑則
 
 1. 開発者は、責任免除条項に対する注意喚起を行い、未成年者には後見人と共にこれを確認せしことを推奨す。本契約は中華人民共和国の法律に準拠せしものとし、紛争は開発者の管轄裁判所にて解決せしものとす。
 
