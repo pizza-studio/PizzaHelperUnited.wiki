@@ -2,9 +2,9 @@
 
 > All translations of this document are for reference purposes only. The original Simplified Chinese version of this document is the only legally binding version.
 
-Pizza Studio has released the "The Pizza Helper" application (2022 version, 2024 re-release) as an open-source app. This service is provided by Pizza Studio (hereinafter referred to as "the Developer") for free via the Mac App Store and iOS App Store.
+Pizza Studio has released the "The Pizza Helper / The Latte Helper" application (2022 version, 2024 re-release) as an open-source app. This service is provided by Pizza Studio (hereinafter referred to as "the Developer") for free via the Mac App Store and iOS App Store.
 
-If someone decides to use the "The Pizza Helper" (hereinafter referred to as "this application"), this page is used to inform visitors about the collection, use, and disclosure of data by the application.
+If someone decides to use the "The Pizza Helper / The Latte Helper" (hereinafter referred to as "this application"), this page is used to inform visitors about the collection, use, and disclosure of data by the application.
 
 If you choose to use the Developer's services, you can decide whether this application collects and uses information related to this privacy policy. The information collected by the Developer is used to provide and improve the service. Except as described in this privacy policy, the Developer will not use or share your information with anyone.
 
@@ -91,9 +91,9 @@ This privacy policy page was created at [privacypolicytemplate.net](https://priv
 
 > 本文件的所有翻译版本仅供参考，唯有简体中文原版具法律效力。
 
-披萨工作室将「披萨小助手」应用（2022 年制，2024 年重制）作为一个开源应用释出。本服务由披萨工作室（下称「开发者」）借由 Mac App Store 与 iOS App Store 以免费的形式原样提供。
+披萨工作室将「披萨小助手/拿铁小助手」应用（2022 年制，2024 年重制）作为一个开源应用释出。本服务由披萨工作室（下称「开发者」）借由 Mac App Store 与 iOS App Store 以免费的形式原样提供。
 
-如果有人决定使用「披萨小助手」（下称「敝应用」）的服务，本页面用于通知访问者关于该应用对资料的收集、使用和披露政策。
+如果有人决定使用「披萨小助手/拿铁小助手」（下称「敝应用」）的服务，本页面用于通知访问者关于该应用对资料的收集、使用和披露政策。
 
 如果阁下选择使用开发者的服务，那么阁下可以决定敝应用是否收集和使用与此隐私政策有关的情资。开发者所收集的情资用于提供和改进服务。除本隐私政策所述情况外，开发者不会与任何人使用或分享阁下的情资。
 
@@ -181,9 +181,9 @@ This privacy policy page was created at [privacypolicytemplate.net](https://priv
 
 > 本文件的所有翻譯版本僅供參考，唯有簡體中文原版具法律效力。
 
-披薩工作室將「披薩小助手」應用（2022 年製，2024 年重製）作為一個開源應用釋出。本服務由披薩工作室（下稱「開發者」）藉由 Mac App Store 與 iOS App Store 以免費的形式原樣提供。
+披薩工作室將「披薩小助手/拿鐵小助手」應用（2022 年製，2024 年重製）作為一個開源應用釋出。本服務由披薩工作室（下稱「開發者」）藉由 Mac App Store 與 iOS App Store 以免費的形式原樣提供。
 
-如果有人決定使用「披薩小助手」（下稱「敝應用」）的服務，本頁面用於通知訪問者關於該應用對資料的收集、使用和披露政策。
+如果有人決定使用「披薩小助手/拿鐵小助手」（下稱「敝應用」）的服務，本頁面用於通知訪問者關於該應用對資料的收集、使用和披露政策。
 
 如果閣下選擇使用開發者的服務，那麼閣下可以決定敝應用是否收集和使用與此隱私政策有關的情資。開發者所收集的情資用於提供和改進服務。除本隱私政策所述情況外，開發者不會與任何人使用或分享閣下的情資。
 
@@ -271,7 +271,7 @@ This privacy policy page was created at [privacypolicytemplate.net](https://priv
 
 > 本書の全ての翻訳は参考のためのみ提供され、簡体字中国語の原本のみが法的効力を有す。
 
-使用者各位、本プライバシーポリシー（以下「本ポリシー」といふ）は、「ピザ助手」アプリ（以下「当アプリ」といふ）に関し、開発者（以下「当方」といふ）が収集し、使用し、または開示せし情報の取扱いに関する規定を定めたものである。
+使用者各位、本プライバシーポリシー（以下「本ポリシー」といふ）は、「ピザ助手/ラテ助手」アプリ（以下「当アプリ」といふ）に関し、開発者（以下「当方」といふ）が収集し、使用し、または開示せし情報の取扱いに関する規定を定めたものである。
 
 当方は当アプリを無償にて提供せしにあたり、使用者が当アプリを利用する際に、収集せし情報について十分にご理解いただくことを要請する。以下の記載に示す内容に従い、当方は当アプリを通じて収集せし情報を適切に取り扱うことを約束せしものである。
 
